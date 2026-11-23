@@ -3121,15 +3121,14 @@ img { max-width: 100%; display: block; }
   color: #fff;
 }
 @media (max-width: 640px) {
+  /* En celular se acomodan en varias filas: así se ven TODAS las categorías
+     de una, sin tener que deslizar al costado. */
   .cat-filtros {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    justify-content: flex-start;
-    padding: 0 16px 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 12px;
     margin-bottom: 16px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
   }
-  .cat-filtros::-webkit-scrollbar { display: none; }
-  .cat-filtro { padding: 7px 14px; font-size: 0.76rem; flex: 0 0 auto; }
+  .cat-filtro { padding: 6px 12px; font-size: 0.74rem; }
 }

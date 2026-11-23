@@ -46,9 +46,11 @@ function renderizarCatFiltros() {
   const cont = document.getElementById("cat-filtros");
   if (!cont) return;
   const actual = CATEGORIA_PAGINA || "todos";
-  cont.innerHTML = CATEGORIAS_META.map(c =>
-    `<a href="categoria.html#${c.key}" class="cat-filtro${c.key === actual ? " activo" : ""}" data-cat="${c.key}">${c.label}</a>`
-  ).join("");
+  cont.innerHTML = CATEGORIAS_META.map(c => {
+    // El chip de "todos" va corto para que entren bien todas las categorías
+    const etq = c.key === "todos" ? "Todos" : c.label;
+    return `<a href="categoria.html#${c.key}" class="cat-filtro${c.key === actual ? " activo" : ""}" data-cat="${c.key}">${etq}</a>`;
+  }).join("");
 }
 
 // Título + chips según la categoría actual
