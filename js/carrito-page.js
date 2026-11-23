@@ -1,8 +1,10 @@
-let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+/* Se descartan los "regalos" guardados de antes (ya no existen los regalos
+   por compra) y se sanean cantidades que excedan el límite. */
+let carrito = (JSON.parse(localStorage.getItem("carrito")) || [])
+  .filter(i => i && !i.regalo && !String(i.id).startsWith("regalo-"));
 
 const MAX_POR_ITEM = 10;
 
-// Sanea cantidades guardadas que excedan el límite (ej. carritos viejos)
 let _saneado = false;
 carrito.forEach(it => {
   if (it.cantidad > MAX_POR_ITEM) { it.cantidad = MAX_POR_ITEM; _saneado = true; }
@@ -96,11 +98,6 @@ function renderizarCarritoPage() {
   const contenedor = document.getElementById("carrito-page-items");
   const totalEl = document.getElementById("carrito-aside-total");
 
-  // Antes de pintar: agregar o retirar los regalos según el monto
-  const desbloqueados = sincronizarRegalos();
-  renderizarMetas();
-  desbloqueados.forEach((m, i) => setTimeout(() => avisarRegalo(m, false), i * 900));
-
   if (carrito.length === 0) {
     contenedor.innerHTML = '<p class="carrito-vacio-msg">Tu carrito está vacío. <a href="index.html#catalogo">Ver productos →</a></p>';
     if (totalEl) totalEl.textContent = "$0 CLP";
@@ -110,20 +107,6 @@ function renderizarCarritoPage() {
   }
 
   contenedor.innerHTML = carrito.map(item => {
-    // Los regalos no se editan ni se eliminan: dependen del monto del pedido
-    if (esRegalo(item)) {
-      const meta = METAS_REGALO.find(m => m.id === String(item.id));
-      return `
-        <div class="carrito-page-item carrito-page-item-regalo">
-          <span class="regalo-icono">${meta.emoji}</span>
-          <div class="carrito-page-item-info">
-            <p class="carrito-page-item-nombre">${item.nombre}</p>
-            <p class="carrito-page-item-cat">Regalo sorpresa</p>
-            <p class="carrito-page-item-precio regalo-gratis">GRATIS</p>
-          </div>
-          <span class="regalo-sello">Incluido</span>
-        </div>`;
-    }
     // Precio y cantidad van juntos dentro de la info: si el selector fuera
     // una columna del grid, se estiraría a todo el ancho disponible.
     return `
@@ -167,97 +150,6 @@ function renderizarCarritoPage() {
 
   renderizarSugeridos();
   actualizarBarraPago(total);
-}
-
-/* =============================================
-   REGALOS POR MONTO
-   Tres objetivos. Al alcanzar uno, el regalo se suma al pedido como
-   producto de $0 y se avisa al cliente. Si el carrito baja del monto,
-   el regalo se retira solo.
-   ============================================= */
-function sincronizarRegalos() {
-  const r = ajustarRegalos(carrito);
-  if (r.cambio) {
-    carrito = r.lista;
-    guardarCarrito();
-    actualizarContador();
-  }
-  return r.nuevos;
-}
-
-function renderizarMetas() {
-  const seccion = document.getElementById("metas");
-  if (!seccion) return;
-
-  const base = subtotalPagado(carrito);
-  if (base <= 0) { seccion.hidden = true; return; }
-  seccion.hidden = false;
-
-  const tope = METAS_REGALO[METAS_REGALO.length - 1].monto;
-  const avance = Math.min(100, (base / tope) * 100);
-  const linea = document.getElementById("metas-linea-llena");
-  if (linea) linea.style.width = avance + "%";
-
-  // Cuánto falta para el próximo regalo
-  const siguiente = METAS_REGALO.find(m => base < m.monto);
-  const falta = document.getElementById("metas-falta");
-  if (falta) {
-    falta.textContent = siguiente
-      ? `Te faltan $${(siguiente.monto - base).toLocaleString("es-CL")} para el próximo regalo`
-      : "¡Desbloqueaste todos los regalos! 🎉";
-  }
-
-  const hitos = document.getElementById("metas-hitos");
-  if (hitos) {
-    hitos.innerHTML = METAS_REGALO.map(m => {
-      const logrado = base >= m.monto;
-      const pos = (m.monto / tope) * 100;
-      return `
-        <button type="button" class="meta-hito ${logrado ? "logrado" : ""}"
-                style="left:${pos}%" data-meta="${m.id}"
-                title="${logrado ? "¡Regalo desbloqueado! Toca para abrirlo" : "Compra $" + m.monto.toLocaleString("es-CL") + " para desbloquearlo"}">
-          <span class="meta-emoji">${logrado ? m.emoji : "🔒"}</span>
-          <span class="meta-monto">$${(m.monto / 1000)}k</span>
-        </button>`;
-    }).join("");
-  }
-}
-
-// Al tocar un regalo desbloqueado se "abre" con una animación
-function abrirRegalo(idMeta) {
-  const meta = METAS_REGALO.find(m => m.id === idMeta);
-  const btn = document.querySelector(`.meta-hito[data-meta="${idMeta}"]`);
-  if (!meta || !btn || !btn.classList.contains("logrado")) return;
-
-  btn.classList.remove("abriendo");
-  void btn.offsetWidth;
-  btn.classList.add("abriendo");
-  avisarRegalo(meta, true);
-}
-
-/* Aviso propio de los regalos: más visible que el del carrito, porque
-   es una buena noticia que conviene que el cliente note. */
-function avisarRegalo(meta, esApertura) {
-  let aviso = document.getElementById("aviso-regalo");
-  if (!aviso) {
-    aviso = document.createElement("div");
-    aviso.id = "aviso-regalo";
-    aviso.className = "aviso-regalo";
-    document.body.appendChild(aviso);
-  }
-  aviso.innerHTML = `
-    <span class="aviso-regalo-emoji">${meta.emoji}</span>
-    <div class="aviso-regalo-txt">
-      <strong>${esApertura ? "Tu regalo sorpresa" : "¡Regalo desbloqueado!"}</strong>
-      <small>${esApertura
-        ? "Lo preparamos y va dentro de tu pedido 📦"
-        : `Superaste $${meta.monto.toLocaleString("es-CL")} · ya está en tu carrito`}</small>
-    </div>`;
-  aviso.classList.remove("activo");
-  void aviso.offsetWidth;
-  aviso.classList.add("activo");
-  clearTimeout(aviso._timer);
-  aviso._timer = setTimeout(() => aviso.classList.remove("activo"), 4200);
 }
 
 /* =============================================
@@ -818,17 +710,14 @@ const WSP_NUMERO = "56966497904";
 function textoPedidoTransferencia() {
   if (carrito.length === 0) return "";
   const lineas = carrito
-    .filter(i => !esRegalo(i))
     .map(i => `• ${i.nombre} — x${i.cantidad} — $${(i.precio * i.cantidad).toLocaleString("es-CL")}`);
 
-  const subtotal = subtotalPagado(carrito);
-  const regalos = carrito.filter(i => esRegalo(i)).map(i => `🎁 ${i.nombre}`);
+  const subtotal = carrito.reduce((s, i) => s + i.precio * i.cantidad, 0);
 
   return [
     "Hola 👋 Quiero pagar por transferencia. Mi pedido:",
     "",
     ...lineas,
-    ...(regalos.length ? ["", ...regalos] : []),
     "",
     `Total productos: $${subtotal.toLocaleString("es-CL")}`,
   ].join("\n");
@@ -964,12 +853,6 @@ function configurarPago() {
     copiarAlPortapapeles(textoPedidoTransferencia(), e.currentTarget));
   document.getElementById("transf-copiar-datos")?.addEventListener("click", e =>
     copiarAlPortapapeles(textoDatosTransferencia(), e.currentTarget));
-
-  // Los hitos se repintan seguido: se escucha en el contenedor
-  document.getElementById("metas-hitos")?.addEventListener("click", e => {
-    const hito = e.target.closest(".meta-hito");
-    if (hito) abrirRegalo(hito.dataset.meta);
-  });
 
   // Modal confirmar eliminar
   document.getElementById("btn-confirm-si")?.addEventListener("click", confirmarEliminar);

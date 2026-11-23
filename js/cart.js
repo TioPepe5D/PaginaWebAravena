@@ -1,4 +1,7 @@
-let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+/* Se descartan los "regalos" que pudieran haber quedado guardados de antes
+   (ya no existen los regalos por compra). */
+let carrito = (JSON.parse(localStorage.getItem("carrito")) || [])
+  .filter(i => i && !i.regalo && !String(i.id).startsWith("regalo-"));
 
 function guardarCarrito() {
   localStorage.setItem("carrito", JSON.stringify(carrito));
@@ -133,13 +136,6 @@ function renderizarCarrito() {
   const totalEl = document.getElementById("carrito-total");
   const badge = document.getElementById("carrito-header-badge");
 
-  // Los regalos se agregan o retiran según cuánto suma el pedido
-  const ajuste = ajustarRegalos(carrito);
-  if (ajuste.cambio) {
-    carrito = ajuste.lista;
-    guardarCarrito();
-  }
-
   const totalItems = carrito.reduce((s, i) => s + i.cantidad, 0);
   if (badge) badge.textContent = totalItems;
 
@@ -167,24 +163,6 @@ function renderizarCarrito() {
   /* Cada producto se desliza a la izquierda para descubrir el botón Eliminar,
      igual que en las apps nativas. El botón queda debajo, fijo. */
   contenedor.innerHTML = carrito.map(item => {
-    // Un regalo no se edita ni se borra: aparece y desaparece con el monto
-    if (esRegalo(item)) {
-      const meta = metaDeRegalo(item);
-      return `
-        <div class="carrito-fila">
-          <div class="carrito-item carrito-item-regalo">
-            <span class="carrito-regalo-icono">${meta.emoji}</span>
-            <div class="carrito-item-info">
-              <p class="carrito-item-nombre">${item.nombre}</p>
-              <p class="carrito-item-categoria">Regalo sorpresa</p>
-              <div class="carrito-item-fila">
-                <p class="carrito-item-precio regalo-gratis">GRATIS</p>
-                <span class="regalo-sello-mini">Incluido</span>
-              </div>
-            </div>
-          </div>
-        </div>`;
-    }
     return `
     <div class="carrito-fila" data-id="${_lineKey(item)}">
       <button class="carrito-fila-borrar" onclick="eliminarDelCarrito('${_lineKey(item)}')" tabindex="-1" aria-label="Eliminar ${item.nombre}">

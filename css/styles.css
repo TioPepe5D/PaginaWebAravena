@@ -1011,8 +1011,9 @@ img { max-width: 100%; display: block; }
 @media (max-width: 640px) {
   .cat-fila { margin-bottom: 28px; }
   .cat-fila-titulo { font-size: 1.25rem; }
-  .marquee-track .producto-card { width: 200px; margin-right: 14px; }
-  .marquee::before, .marquee::after { width: 24px; }
+  /* Tarjetas más angostas: en pantalla de celular se ven 2 (o más) a la vez */
+  .marquee-track .producto-card { width: 46vw; max-width: 180px; margin-right: 12px; }
+  .marquee::before, .marquee::after { width: 16px; }
 }
 /* Accesibilidad: sin animación → carrusel deslizable a mano */
 @media (prefers-reduced-motion: reduce) {
@@ -2917,38 +2918,6 @@ img { max-width: 100%; display: block; }
   box-shadow: var(--led-glow);
 }
 
-/* Regalo dentro del panel lateral */
-.carrito-item-regalo {
-  border-color: rgba(var(--color-diamante-rgb), 0.5);
-  background: linear-gradient(140deg, rgba(var(--color-diamante-rgb), 0.14), transparent 65%), var(--color-card);
-}
-.carrito-regalo-icono {
-  flex: 0 0 auto;
-  width: 62px;
-  height: 62px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: var(--radio);
-  font-size: 1.7rem;
-  background: rgba(var(--color-diamante-rgb), 0.1);
-  border: 1px dashed rgba(var(--color-diamante-rgb), 0.45);
-}
-.carrito-item-precio.regalo-gratis {
-  color: var(--color-diamante);
-  letter-spacing: 1px;
-}
-.regalo-sello-mini {
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
-  color: #041018;
-  background: var(--color-diamante);
-}
-
 /* =============================================
    ORDEN POR PRECIO (páginas de categoría)
    ============================================= */
@@ -3061,107 +3030,106 @@ img { max-width: 100%; display: block; }
   .aviso-compra.activo { transform: none; }
 }
 
+
 /* =============================================
-   MECHA DE REGALOS
-   Fija bajo la cinta (header 65px + ticker 38px), avanza con el carrito.
+   NAVEGACIÓN INFERIOR (estilo app) — solo celular
+   Inicio / Catálogo / Pedido. La arma js/bottom-nav.js.
    ============================================= */
-.mecha {
-  position: sticky;
-  top: 103px;
-  z-index: 880;
-  display: block;
-  padding: 6px 24px 7px;
-  text-decoration: none;
-  background: linear-gradient(180deg, rgba(9,18,38,0.97), rgba(6,12,24,0.97));
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(var(--color-diamante-rgb), 0.18);
-}
-.mecha-texto {
-  display: block;
-  margin-bottom: 5px;
-  text-align: center;
-  font-family: var(--fuente-secundaria);
-  font-size: 0.73rem;
-  letter-spacing: 0.2px;
-  color: #a7adb3;
-  transition: color 0.3s ease;
-}
-.mecha-texto b {
-  color: var(--color-diamante);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
+:root { --bnav: 56px; }
+.bottom-nav { display: none; }
+
+@media (max-width: 768px) {
+  .bottom-nav {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: calc(var(--bnav) + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    background: rgba(8, 12, 22, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(var(--color-diamante-rgb), 0.18);
+    box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.5);
+  }
+  .bottom-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    text-decoration: none;
+    color: #8b949e;
+    font-family: var(--fuente-secundaria);
+    font-size: 0.63rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    transition: color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .bottom-nav-item svg { width: 23px; height: 23px; }
+  .bottom-nav-item.activo { color: var(--color-diamante); }
+  .bottom-nav-item:active { color: var(--color-diamante-suave); }
+  .bottom-nav-ico { position: relative; display: inline-flex; }
+  .bottom-nav-badge {
+    position: absolute; top: -5px; right: -9px;
+    min-width: 16px; height: 16px; padding: 0 4px;
+    border-radius: 999px;
+    background: var(--color-primario);
+    color: #fff;
+    font-size: 0.6rem;
+    font-weight: 800;
+    line-height: 1;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .bottom-nav-badge[hidden] { display: none; }
+
+  /* Las páginas con la barra reservan espacio abajo para no quedar tapadas */
+  body:has(.bottom-nav) {
+    padding-bottom: calc(var(--bnav) + env(safe-area-inset-bottom));
+  }
 }
 
-/* La pista deja un poco de aire a los lados para que el último punto (al
-   100%) no se corte en el borde */
-.mecha-pista {
-  position: relative;
-  display: block;
-  height: 4px;
-  margin: 0 16px;
-  border-radius: 999px;
-  background: rgba(255,255,255,0.1);
-}
-.mecha-llena {
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 0;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--color-primario), var(--color-diamante));
-  box-shadow: 0 0 5px rgba(var(--color-diamante-rgb), 0.35);
-  transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-/* Punto en la punta de lo recorrido. Estático: sin parpadeo, para no
-   sumar movimiento a una barra que ya convive con la cinta que se desplaza */
-.mecha-chispa {
-  position: absolute;
-  right: -5px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 0.62rem;
-  line-height: 1;
-  filter: drop-shadow(0 0 3px rgba(var(--color-diamante-rgb), 0.7));
-}
-
-/* Hitos sobre la pista */
-.mecha-hito {
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
+/* =============================================
+   FILTROS POR CATEGORÍA (página del catálogo)
+   ============================================= */
+.cat-filtros {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1px;
-  pointer-events: none;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto 22px;
+  max-width: 1000px;
 }
-.mecha-hito i {
-  width: 11px;
-  height: 11px;
-  display: block;
-  border-radius: 50%;
-  background: #0b1220;
-  border: 1.5px solid rgba(255,255,255,0.22);
-  opacity: 0.6;
-  transition: all 0.35s ease;
+.cat-filtro {
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--color-borde);
+  background: var(--color-card);
+  color: var(--color-texto-suave);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
 }
-/* Al alcanzarlo se enciende */
-.mecha-hito.logrado i {
-  filter: none;
-  opacity: 1;
-  border-color: var(--color-diamante);
-  box-shadow: 0 0 10px rgba(var(--color-diamante-rgb), 0.8);
-  transform: scale(1.15);
+.cat-filtro:hover { border-color: rgba(var(--color-diamante-rgb), 0.5); color: var(--color-texto); }
+.cat-filtro.activo {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-primario-oscuro));
+  border-color: var(--color-primario);
+  color: #fff;
 }
-
-.mecha:hover .mecha-texto { color: #d5d9dd; }
-.mecha.mecha-completa .mecha-texto b { color: #4ade80; }
-
-@media (max-width: 600px) {
-  .mecha { padding: 5px 14px 6px; top: 103px; }
-  .mecha-texto { font-size: 0.67rem; margin-bottom: 4px; }
-  .mecha-pista { margin: 0 14px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .mecha-chispa { animation: none; }
-  .mecha-llena { transition: none; }
+@media (max-width: 640px) {
+  .cat-filtros {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding: 0 16px 4px;
+    margin-bottom: 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .cat-filtros::-webkit-scrollbar { display: none; }
+  .cat-filtro { padding: 7px 14px; font-size: 0.76rem; flex: 0 0 auto; }
 }

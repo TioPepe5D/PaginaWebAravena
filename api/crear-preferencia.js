@@ -1,6 +1,5 @@
 const { MercadoPagoConfig, Preference } = require("mercadopago");
 const { createClient } = require("@supabase/supabase-js");
-const { METAS_REGALO, esRegalo } = require("../js/regalos.js");
 
 const SUPA_URL = 'https://qcaxddxxmrwfihnyepbo.supabase.co';
 
@@ -73,12 +72,11 @@ module.exports = async (req, res) => {
   }
 
   // ── Validar precios SERVER-SIDE contra el catálogo real ──
-  // Los regalos por monto no están en el catálogo: se ignoran aquí y el
-  // servidor los vuelve a calcular más abajo según el subtotal real. Así
-  // nadie puede reclamar un regalo que no corresponde.
   const itemsValidados = [];
   for (const it of itemsInput) {
-    if (esRegalo(it.id)) continue;
+    // Defensa: ignora "regalos" que pudieran venir de un carrito viejo
+    // (ya no existen) para que no rompan el pago con "producto no encontrado".
+    if (String(it.id).startsWith("regalo-")) continue;
 
     const p = porId.get(String(it.id));
     if (!p) {
@@ -131,25 +129,13 @@ module.exports = async (req, res) => {
 
   const subtotal = itemsValidados.reduce((s, i) => s + i.precio * i.cantidad, 0);
 
-  // Regalos que corresponden según el subtotal verificado en el servidor
-  const regalosGanados = METAS_REGALO.filter(m => subtotal >= m.monto).map(m => ({
-    id:       m.id,
-    nombre:   m.nombre,
-    cantidad: 1,
-    precio:   0,
-    imagen:   "",
-    regalo:   true
-  }));
-
   // 3%: debe coincidir con lo que se le mostró al cliente en el carrito
   const comision = Math.round(subtotal * 0.03);
   const total    = subtotal + comision;
 
   // ── Guardar pedido con total verificado ──
-  // Los regalos se guardan junto a los productos para que en bodega
-  // aparezcan en la lista de lo que hay que despachar.
   const payload = {
-    items: [...itemsValidados, ...regalosGanados],
+    items: itemsValidados,
     total,
     estado: "pendiente"
   };

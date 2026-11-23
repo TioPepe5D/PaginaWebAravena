@@ -9,7 +9,7 @@ const EN_PAGINA_CATEGORIA = /categoria/.test(location.pathname);
 // Categoría concreta: categoria.html#collares (el hash sobrevive a las
 // redirecciones "clean URL" del servidor, que descartan ?c=). Si se llega
 // sin categoría, queda "" y la página muestra el catálogo completo.
-const CATEGORIA_PAGINA = EN_PAGINA_CATEGORIA
+let CATEGORIA_PAGINA = EN_PAGINA_CATEGORIA
   ? (location.hash.replace('#','') || new URLSearchParams(location.search).get('c') || '')
   : '';
 
@@ -38,6 +38,26 @@ const CATEGORIAS_META = [
 
 function etiquetaCategoria(key) {
   return (CATEGORIAS_META.find(c => c.key === key) || {}).label || key;
+}
+
+/* Chips de filtro por categoría (página del catálogo). Cada uno lleva a
+   categoria.html#<key>; el cambio de hash se maneja sin recargar la página. */
+function renderizarCatFiltros() {
+  const cont = document.getElementById("cat-filtros");
+  if (!cont) return;
+  const actual = CATEGORIA_PAGINA || "todos";
+  cont.innerHTML = CATEGORIAS_META.map(c =>
+    `<a href="categoria.html#${c.key}" class="cat-filtro${c.key === actual ? " activo" : ""}" data-cat="${c.key}">${c.label}</a>`
+  ).join("");
+}
+
+// Título + chips según la categoría actual
+function actualizarVistaCategoria() {
+  const etq = CATEGORIA_PAGINA ? etiquetaCategoria(CATEGORIA_PAGINA) : "Todos los Productos";
+  const titulo = document.getElementById("catalogo-titulo");
+  if (titulo) titulo.textContent = etq;
+  document.title = etq + " — Joyería Aravena";
+  renderizarCatFiltros();
 }
 
 /* Devuelve los productos de una categoría. Algunas agrupan por material
@@ -592,11 +612,16 @@ async function inicializarCatalogo() {
   const buscador = document.getElementById("filtro-nombre");
   if (buscador && buscador.value) buscador.value = "";
 
-  // Página de categoría: título según ?c=
-  if (CATEGORIA_PAGINA) {
-    const titulo = document.getElementById("catalogo-titulo");
-    if (titulo) titulo.textContent = etiquetaCategoria(CATEGORIA_PAGINA);
-    document.title = etiquetaCategoria(CATEGORIA_PAGINA) + " — Joyería Aravena";
+  // Página de categoría: título + chips de filtro, y cambio sin recargar
+  if (EN_PAGINA_CATEGORIA) {
+    actualizarVistaCategoria();
+    window.addEventListener("hashchange", () => {
+      CATEGORIA_PAGINA = location.hash.replace("#", "") || "";
+      reiniciarPaginacion();
+      actualizarVistaCategoria();
+      renderizarProductos();
+      document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   renderizarProductos();
