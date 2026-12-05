@@ -1421,11 +1421,10 @@ img { max-width: 100%; display: block; }
   height: 260px;
   object-fit: cover;
   background-color: var(--color-fondo-secundario);
-  filter: brightness(0.9);
-  transition: filter 0.4s ease, transform 0.5s ease;
+  transition: transform 0.5s ease;
 }
 
-.producto-card:hover img { filter: brightness(1.05); transform: scale(1.04); }
+.producto-card:hover img { transform: scale(1.04); }
 
 .producto-info { padding: 16px; }
 

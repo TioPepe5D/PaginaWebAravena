@@ -423,7 +423,6 @@ function beneficiosProducto() {
   return [
     { icono: '💰', titulo: 'Precio mayorista, sin intermediarios' },
     { icono: '🚚', titulo: 'Despacho a todo Chile en 1 a 3 días' },
-    { icono: '🎁', titulo: 'Regalos desde $50.000' },
     { icono: '💳', titulo: 'Débito, crédito o transferencia' },
     { icono: '🏬', titulo: 'O retíralo en bodega, Providencia' },
   ];
@@ -452,7 +451,6 @@ function abrirDetalleProducto(id) {
       <p class="detalle-categoria">${etiquetaCategoria(producto.categoria)}</p>
       <h2 class="detalle-nombre">${producto.nombre}</h2>
       <p class="detalle-precio">${precioInicial > 0 ? '<span id="detalle-precio-val">$' + precioInicial.toLocaleString("es-CL") + ' CLP</span>' : '<span class="precio-consultar">Consultar precio</span>'}</p>
-      <p class="detalle-descripcion">${descripcionProducto(producto)}</p>
       ${esOpciones ? `
       <div class="detalle-opciones">
         <span class="detalle-opciones-label">Elige tu opción</span>
