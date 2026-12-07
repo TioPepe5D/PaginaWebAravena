@@ -976,11 +976,6 @@ img { max-width: 100%; display: block; }
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;     /* no arrastra la página al llegar al borde */
   cursor: grab;
-  /* Difuminado de los extremos. Va como máscara y no como capas encima:
-     dentro de un contenedor con scroll, un elemento position:absolute se
-     desplaza junto al contenido y cruzaba las fotos como una banda. */
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 42px, #000 calc(100% - 42px), transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 42px, #000 calc(100% - 42px), transparent);
 }
 .marquee::-webkit-scrollbar { display: none; }
 .marquee.arrastrando { cursor: grabbing; }
