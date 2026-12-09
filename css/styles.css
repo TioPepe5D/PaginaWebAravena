@@ -3029,23 +3029,26 @@ img { max-width: 100%; display: block; }
    NAVEGACIÓN INFERIOR (estilo app) — solo celular
    Inicio / Catálogo / Pedido. La arma js/bottom-nav.js.
    ============================================= */
-:root { --bnav: 56px; }
+:root { --bnav: 56px; --bnav-gap: 14px; }
 .bottom-nav { display: none; }
 
 @media (max-width: 768px) {
+  /* Barra flotante: despegada del borde inferior para que no choque con la
+     barra de gestos del teléfono (iPhone/Android). */
   .bottom-nav {
     position: fixed;
-    left: 0; right: 0; bottom: 0;
+    left: 10px; right: 10px;
+    bottom: calc(var(--bnav-gap) + env(safe-area-inset-bottom));
     z-index: 1000;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    height: calc(var(--bnav) + env(safe-area-inset-bottom));
-    padding-bottom: env(safe-area-inset-bottom);
+    height: var(--bnav);
+    border-radius: 18px;
     background: rgba(8, 12, 22, 0.97);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border-top: 1px solid rgba(var(--color-diamante-rgb), 0.18);
-    box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(var(--color-diamante-rgb), 0.18);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
   }
   .bottom-nav-item {
     display: flex;
@@ -3081,7 +3084,7 @@ img { max-width: 100%; display: block; }
 
   /* Las páginas con la barra reservan espacio abajo para no quedar tapadas */
   body:has(.bottom-nav) {
-    padding-bottom: calc(var(--bnav) + env(safe-area-inset-bottom));
+    padding-bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 12px);
   }
 }
 

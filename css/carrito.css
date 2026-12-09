@@ -946,7 +946,7 @@ body > .footer { margin-top: auto; }
     position: fixed;
     left: 0; right: 0;
     /* Encima de la barra de navegación inferior (no la tapa) */
-    bottom: calc(var(--bnav) + env(safe-area-inset-bottom));
+    bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 8px);
     z-index: 900;
     padding: 12px 16px;
     background: rgba(6, 12, 18, 0.94);
