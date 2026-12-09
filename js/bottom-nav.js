@@ -34,6 +34,21 @@
     </a>`;
   document.body.appendChild(nav);
 
+  /* Al tocar la pestaña en la que YA estás, no recarga: solo sube al inicio.
+     Entre páginas distintas navega normal (con la transición suave del CSS). */
+  nav.addEventListener("click", (e) => {
+    const a = e.target.closest(".bottom-nav-item");
+    if (!a) return;
+    const href = a.getAttribute("href") || "";
+    const destino = /index/.test(href) ? "inicio"
+                  : /categoria/.test(href) ? "catalogo"
+                  : /carrito/.test(href) ? "pedido" : "";
+    if (destino !== activa) return;                       // otra página: deja navegar
+    if (activa === "catalogo" && location.hash !== "#todos") return; // deja ir a #todos (sin recargar)
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
   const badge = document.getElementById("bottom-nav-badge");
   function contarCarrito() {
     try {

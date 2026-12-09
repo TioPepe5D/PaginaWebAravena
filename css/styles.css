@@ -3044,11 +3044,12 @@ img { max-width: 100%; display: block; }
     grid-template-columns: repeat(3, 1fr);
     height: var(--bnav);
     border-radius: 18px;
-    background: rgba(8, 12, 22, 0.97);
+    /* Azul noche elevado: se distingue del fondo negro de la página */
+    background: linear-gradient(180deg, #223150 0%, #151f38 100%);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(var(--color-diamante-rgb), 0.18);
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(var(--color-diamante-rgb), 0.45);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 18px rgba(var(--color-diamante-rgb), 0.12);
   }
   .bottom-nav-item {
     display: flex;
@@ -3057,7 +3058,7 @@ img { max-width: 100%; display: block; }
     justify-content: center;
     gap: 3px;
     text-decoration: none;
-    color: #8b949e;
+    color: #b4bdcc;
     font-family: var(--fuente-secundaria);
     font-size: 0.63rem;
     font-weight: 600;
@@ -3086,7 +3087,17 @@ img { max-width: 100%; display: block; }
   body:has(.bottom-nav) {
     padding-bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 12px);
   }
+
+  /* En celular el carrito se abre desde la pestaña "Pedido": el icono del
+     encabezado sobra, así que se oculta (en escritorio sigue visible). */
+  #carrito-btn { display: none !important; }
 }
+
+/* Transición suave al cambiar de página (Inicio/Catálogo/Pedido): en vez de
+   un parpadeo blanco, las páginas se funden. Donde el navegador no lo soporta,
+   simplemente navega como siempre. */
+@view-transition { navigation: auto; }
+html { background: var(--color-fondo, #000); }
 
 /* =============================================
    FILTROS POR CATEGORÍA (página del catálogo)
