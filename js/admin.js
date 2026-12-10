@@ -938,14 +938,12 @@ function verDetalle(pedidoId) {
         </button>
       </div>
       <div class="modal-info-grid">
+        ${(de.empresa || de.preferencia) ? `<div class="modal-info-bloque"><p class="modal-info-label">Despacho</p><p class="modal-info-valor">${[de.empresa, de.preferencia].filter(Boolean).join(' | ')}</p></div>` : ''}
         ${de.nombre    ? `<div class="modal-info-bloque"><p class="modal-info-label">Nombre</p><p class="modal-info-valor">${de.nombre}</p></div>` : ''}
-        ${de.correo    ? `<div class="modal-info-bloque"><p class="modal-info-label">Correo</p><p class="modal-info-valor">${de.correo}</p></div>` : ''}
         ${de.telefono  ? `<div class="modal-info-bloque"><p class="modal-info-label">Teléfono</p><p class="modal-info-valor">${de.telefono}</p></div>` : ''}
-        ${de.tipoDocumento ? `<div class="modal-info-bloque"><p class="modal-info-label">Documento</p><p class="modal-info-valor">${de.tipoDocumento === 'Factura' ? '📄 Factura' : '🧾 Boleta'}</p></div>` : ''}
         ${de.rut       ? `<div class="modal-info-bloque"><p class="modal-info-label">${de.tipoDocumento === 'Factura' ? 'RUT a facturar' : 'RUT'}</p><p class="modal-info-valor">${de.rut}</p></div>` : ''}
         ${de.ciudad    ? `<div class="modal-info-bloque"><p class="modal-info-label">Ciudad</p><p class="modal-info-valor">${de.ciudad}</p></div>` : ''}
-        ${de.empresa   ? `<div class="modal-info-bloque"><p class="modal-info-label">Empresa envío</p><p class="modal-info-valor">${de.empresa}</p></div>` : ''}
-        ${de.preferencia ? `<div class="modal-info-bloque"><p class="modal-info-label">Preferencia</p><p class="modal-info-valor">${de.preferencia}</p></div>` : ''}
+        ${de.correo    ? `<div class="modal-info-bloque"><p class="modal-info-label">Correo</p><p class="modal-info-valor">${de.correo}</p></div>` : ''}
         ${de.sucursal  ? `<div class="modal-info-bloque"><p class="modal-info-label">Sucursal</p><p class="modal-info-valor">${de.sucursal}</p></div>` : ''}
         ${de.domicilio ? `<div class="modal-info-bloque modal-info-full"><p class="modal-info-label">Domicilio</p><p class="modal-info-valor">${de.domicilio}</p></div>` : ''}
       </div>
@@ -1023,16 +1021,14 @@ function copiarDatosEnvio(pedidoId, btn) {
   if (!de) return;
 
   const lineas = [
-    '📦 Datos de envío — Joyería Aravena',
-    de.nombre    ? `Nombre: ${de.nombre}`                        : null,
-    de.correo    ? `Correo: ${de.correo}`                        : null,
-    de.telefono  ? `Teléfono: ${de.telefono}`                    : null,
-    de.rut       ? `RUT: ${de.rut}`                              : null,
-    de.ciudad    ? `Ciudad: ${de.ciudad}`                        : null,
-    de.empresa   ? `Empresa de envío: ${de.empresa}`             : null,
-    de.preferencia ? `Preferencia: ${de.preferencia}`            : null,
-    de.sucursal  ? `Sucursal: ${de.sucursal}`                    : null,
-    de.domicilio ? `Domicilio: ${de.domicilio}`                  : null,
+    (de.empresa || de.preferencia) ? [de.empresa, de.preferencia].filter(Boolean).join(' | ') : null,
+    de.nombre      || null,
+    de.telefono    || null,
+    de.rut         || null,
+    de.ciudad      || null,
+    de.correo      || null,
+    de.sucursal    || null,
+    de.domicilio   || null,
   ].filter(Boolean).join('\n');
 
   navigator.clipboard.writeText(lineas).then(() => {
