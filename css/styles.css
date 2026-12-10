@@ -3029,23 +3029,27 @@ img { max-width: 100%; display: block; }
    NAVEGACIÓN INFERIOR (estilo app) — solo celular
    Inicio / Catálogo / Pedido. La arma js/bottom-nav.js.
    ============================================= */
-:root { --bnav: 56px; }
+:root { --bnav: 56px; --bnav-gap: 14px; }
 .bottom-nav { display: none; }
 
 @media (max-width: 768px) {
+  /* Barra flotante: despegada del borde inferior para que no choque con la
+     barra de gestos del teléfono (iPhone/Android). */
   .bottom-nav {
     position: fixed;
-    left: 0; right: 0; bottom: 0;
+    left: 10px; right: 10px;
+    bottom: calc(var(--bnav-gap) + env(safe-area-inset-bottom));
     z-index: 1000;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    height: calc(var(--bnav) + env(safe-area-inset-bottom));
-    padding-bottom: env(safe-area-inset-bottom);
-    background: rgba(8, 12, 22, 0.97);
+    height: var(--bnav);
+    border-radius: 18px;
+    /* Azul noche elevado: se distingue del fondo negro de la página */
+    background: linear-gradient(180deg, #223150 0%, #151f38 100%);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border-top: 1px solid rgba(var(--color-diamante-rgb), 0.18);
-    box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(var(--color-diamante-rgb), 0.45);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 18px rgba(var(--color-diamante-rgb), 0.12);
   }
   .bottom-nav-item {
     display: flex;
@@ -3054,7 +3058,7 @@ img { max-width: 100%; display: block; }
     justify-content: center;
     gap: 3px;
     text-decoration: none;
-    color: #8b949e;
+    color: #b4bdcc;
     font-family: var(--fuente-secundaria);
     font-size: 0.63rem;
     font-weight: 600;
@@ -3081,9 +3085,19 @@ img { max-width: 100%; display: block; }
 
   /* Las páginas con la barra reservan espacio abajo para no quedar tapadas */
   body:has(.bottom-nav) {
-    padding-bottom: calc(var(--bnav) + env(safe-area-inset-bottom));
+    padding-bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 12px);
   }
+
+  /* En celular el carrito se abre desde la pestaña "Pedido": el icono del
+     encabezado sobra, así que se oculta (en escritorio sigue visible). */
+  #carrito-btn { display: none !important; }
 }
+
+/* Transición suave al cambiar de página (Inicio/Catálogo/Pedido): en vez de
+   un parpadeo blanco, las páginas se funden. Donde el navegador no lo soporta,
+   simplemente navega como siempre. */
+@view-transition { navigation: auto; }
+html { background: var(--color-fondo, #000); }
 
 /* =============================================
    FILTROS POR CATEGORÍA (página del catálogo)

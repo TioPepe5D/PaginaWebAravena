@@ -355,10 +355,12 @@
 
 /* La burbuja se sube para no quedar tapada por las barras inferiores */
 @media (max-width: 768px) {
-  /* Encima de la barra de navegación (estilo app) */
-  body:has(.bottom-nav) .asis-burbuja { bottom: calc(var(--bnav) + 16px); }
+  /* Encima de la barra de navegación flotante (estilo app) */
+  body:has(.bottom-nav) .asis-burbuja {
+    bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 18px);
+  }
   /* En el carrito, además por encima de la barra de pago */
   body:has(.bottom-nav):has(#carrito-barra-pago:not([hidden])) .asis-burbuja {
-    bottom: calc(var(--bnav) + 84px);
+    bottom: calc(var(--bnav) + var(--bnav-gap) + env(safe-area-inset-bottom) + 86px);
   }
 }
