@@ -8,7 +8,23 @@ let db = null;
 try {
   const supa = window.supabase || window.Supabase;
   if (supa && supa.createClient) {
-    db = supa.createClient(SUPA_URL, SUPA_KEY);
+    db = supa.createClient(SUPA_URL, SUPA_KEY, {
+      auth: {
+        persistSession: true,
+        autoRefreshToken: true,
+        detectSessionInUrl: false,
+      }
+    });
+
+    // Renueva el token cada 10 minutos para que la sesión nunca expire
+    // mientras la pestaña esté abierta.
+    setInterval(async () => {
+      try {
+        const { data: { session } } = await db.auth.getSession();
+        if (session) await db.auth.refreshSession();
+      } catch (_) {}
+    }, 10 * 60 * 1000);
+
   } else {
     console.warn('[Auth] Supabase CDN no cargó correctamente');
   }
