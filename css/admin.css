@@ -948,6 +948,28 @@
   letter-spacing: 0.02em;
 }
 
+.modal-header-acciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-copiar-detalle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--color-primario);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn-copiar-detalle:hover { background: var(--color-primario-oscuro); transform: translateY(-1px); }
+
 .modal-cerrar {
   background: transparent;
   border: none;

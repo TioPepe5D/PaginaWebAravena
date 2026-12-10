@@ -1016,6 +1016,82 @@ function cerrarModal() {
 }
 
 /* ── Copiar datos de envío ──────────────── */
+function copiarDatosEnvio(pedidoId, btn) {
+  const pedido = todosLosPedidos.find(p => String(p.id) === String(pedidoId));
+  if (!pedido) return;
+  const de = pedido.datos_envio;
+  if (!de) return;
+
+  const lineas = [
+    '📦 Datos de envío — Joyería Aravena',
+    de.nombre    ? `Nombre: ${de.nombre}`                        : null,
+    de.correo    ? `Correo: ${de.correo}`                        : null,
+    de.telefono  ? `Teléfono: ${de.telefono}`                    : null,
+    de.rut       ? `RUT: ${de.rut}`                              : null,
+    de.ciudad    ? `Ciudad: ${de.ciudad}`                        : null,
+    de.empresa   ? `Empresa de envío: ${de.empresa}`             : null,
+    de.preferencia ? `Preferencia: ${de.preferencia}`            : null,
+    de.sucursal  ? `Sucursal: ${de.sucursal}`                    : null,
+    de.domicilio ? `Domicilio: ${de.domicilio}`                  : null,
+  ].filter(Boolean).join('\n');
+
+  navigator.clipboard.writeText(lineas).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = '✓ Copiado';
+    setTimeout(() => { btn.textContent = orig; }, 2000);
+  });
+}
+window.copiarDatosEnvio = copiarDatosEnvio;
+
+/* ── Copiar detalle completo de compra ───── */
+function copiarDetalleCompra(btn) {
+  const pedido = pedidoActual;
+  if (!pedido) return;
+
+  const fecha = new Date(pedido.created_at).toLocaleString('es-CL');
+  const idCorto = String(pedido.id).slice(0, 8).toUpperCase();
+  const items = Array.isArray(pedido.items) ? pedido.items : [];
+  const total = Number(pedido.total) || 0;
+  const de = pedido.datos_envio || null;
+
+  const lineasProductos = items.map(i => {
+    const subtotal = Number(i.precio) * Number(i.cantidad);
+    return `• ${i.nombre} × ${i.cantidad} — $${subtotal.toLocaleString('es-CL')}`;
+  });
+
+  const partes = [
+    '📦 Detalle de tu compra — Joyería Aravena',
+    `Fecha: ${fecha}`,
+    `Pedido #${idCorto}`,
+    '',
+    'Productos:',
+    ...lineasProductos,
+    '',
+    '─────────────────',
+    `Total: $${total.toLocaleString('es-CL')} CLP`,
+  ];
+
+  if (de) {
+    partes.push('', '📍 Datos de envío:');
+    if (de.nombre)      partes.push(`Nombre: ${de.nombre}`);
+    if (de.telefono)    partes.push(`Teléfono: ${de.telefono}`);
+    if (de.correo)      partes.push(`Correo: ${de.correo}`);
+    if (de.ciudad)      partes.push(`Ciudad: ${de.ciudad}`);
+    if (de.empresa)     partes.push(`Empresa: ${de.empresa}`);
+    if (de.preferencia) partes.push(`Preferencia: ${de.preferencia}`);
+    if (de.sucursal)    partes.push(`Sucursal: ${de.sucursal}`);
+    if (de.domicilio)   partes.push(`Domicilio: ${de.domicilio}`);
+  }
+
+  navigator.clipboard.writeText(partes.join('\n')).then(() => {
+    const orig = btn.innerHTML;
+    btn.innerHTML = '✓ ¡Copiado!';
+    btn.style.background = '#16a34a';
+    setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; }, 2500);
+    mostrarToast('Detalle copiado', 'Listo para pegar en WhatsApp o email.', 'ok');
+  });
+}
+window.copiarDetalleCompra = copiarDetalleCompra;
 
 /* ── Exportar CSV ───────────────────────── */
 function exportarCSV() {
