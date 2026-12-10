@@ -1048,40 +1048,27 @@ function copiarDetalleCompra(btn) {
   const pedido = pedidoActual;
   if (!pedido) return;
 
-  const fecha = new Date(pedido.created_at).toLocaleString('es-CL');
+  const fecha = new Date(pedido.created_at).toLocaleDateString('es-CL', { day: 'numeric', month: 'long', year: 'numeric' });
   const idCorto = String(pedido.id).slice(0, 8).toUpperCase();
   const items = Array.isArray(pedido.items) ? pedido.items : [];
   const total = Number(pedido.total) || 0;
-  const de = pedido.datos_envio || null;
 
   const lineasProductos = items.map(i => {
     const subtotal = Number(i.precio) * Number(i.cantidad);
-    return `• ${i.nombre} × ${i.cantidad} — $${subtotal.toLocaleString('es-CL')}`;
+    return `  ${i.nombre} x${i.cantidad}   $${subtotal.toLocaleString('es-CL')}`;
   });
 
   const partes = [
-    '📦 Detalle de tu compra — Joyería Aravena',
-    `Fecha: ${fecha}`,
-    `Pedido #${idCorto}`,
-    '',
-    'Productos:',
+    `✨ Joyería Aravena`,
+    `Detalle de tu compra`,
+    ``,
+    `📅 ${fecha}`,
+    `🔖 Pedido #${idCorto}`,
+    ``,
     ...lineasProductos,
-    '',
-    '─────────────────',
-    `Total: $${total.toLocaleString('es-CL')} CLP`,
+    ``,
+    `💰 *Total: $${total.toLocaleString('es-CL')} CLP*`,
   ];
-
-  if (de) {
-    partes.push('', '📍 Datos de envío:');
-    if (de.nombre)      partes.push(`Nombre: ${de.nombre}`);
-    if (de.telefono)    partes.push(`Teléfono: ${de.telefono}`);
-    if (de.correo)      partes.push(`Correo: ${de.correo}`);
-    if (de.ciudad)      partes.push(`Ciudad: ${de.ciudad}`);
-    if (de.empresa)     partes.push(`Empresa: ${de.empresa}`);
-    if (de.preferencia) partes.push(`Preferencia: ${de.preferencia}`);
-    if (de.sucursal)    partes.push(`Sucursal: ${de.sucursal}`);
-    if (de.domicilio)   partes.push(`Domicilio: ${de.domicilio}`);
-  }
 
   navigator.clipboard.writeText(partes.join('\n')).then(() => {
     const orig = btn.innerHTML;
