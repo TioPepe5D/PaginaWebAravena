@@ -2,15 +2,6 @@ const productos = [
 
   {
     id: 1,
-    nombre: "Lote de Collares Cadenas Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 94990,
-    imagen: "img/eff9f9d8-d2b0-44bb-91f5-a642932cc621.jpg",
-    descripcion: "Lote de Collares Cadenas Plata 925"
-  },
-  {
-    id: 2,
     nombre: "Collares Luxury",
     categoria: "collares",
     material: "plata-nacional",
@@ -19,7 +10,7 @@ const productos = [
     descripcion: "Collares Luxury"
   },
   {
-    id: 3,
+    id: 2,
     nombre: "Cadena Oro Goldfield Italiano 18K — $78.990",
     categoria: "collares",
     material: "oro-goldfit",
@@ -28,7 +19,7 @@ const productos = [
     descripcion: "Cadena Oro Goldfield Italiano 18K — $78.990"
   },
   {
-    id: 4,
+    id: 3,
     nombre: "Lote 7 Rosarios Gruesos",
     categoria: "collares",
     material: "plata-nacional",
@@ -37,7 +28,7 @@ const productos = [
     descripcion: "Lote 7 Rosarios Gruesos"
   },
   {
-    id: 5,
+    id: 4,
     nombre: "Lote de Collares Shiny",
     categoria: "collares",
     material: "plata-nacional",
@@ -46,16 +37,7 @@ const productos = [
     descripcion: "Lote de Collares Shiny"
   },
   {
-    id: 6,
-    nombre: "Lote Collares LV Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 49990,
-    imagen: "img/e10cc410-bfe4-4885-bd69-5e2b30bd7bbe.jpg",
-    descripcion: "Lote Collares LV Plata 925"
-  },
-  {
-    id: 7,
+    id: 5,
     nombre: "Cadena de Hombre Oro Goldfield 18K",
     categoria: "collares",
     material: "oro-goldfit",
@@ -64,7 +46,7 @@ const productos = [
     descripcion: "Cadena de Hombre Oro Goldfield 18K"
   },
   {
-    id: 8,
+    id: 6,
     nombre: "Lote de Collares Oro Goldfield 18K",
     categoria: "collares",
     material: "oro-goldfit",
@@ -73,34 +55,7 @@ const productos = [
     descripcion: "Lote de Collares Oro Goldfield 18K"
   },
   {
-    id: 9,
-    nombre: "Collares Exclusivos",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 44990,
-    imagen: "img/b4346129-b0cc-4793-80eb-22393b6b9df9.jpg",
-    descripcion: "Collares Exclusivos"
-  },
-  {
-    id: 10,
-    nombre: "Collares Luxury Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 42990,
-    imagen: "img/dd60cfed-164a-425a-a578-c7a3bd789660.jpg",
-    descripcion: "Collares Luxury Plata 925"
-  },
-  {
-    id: 11,
-    nombre: "Lote de Collares para Ellos Fútbol Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 40990,
-    imagen: "img/5d52b68c-4369-44e7-b262-0f2d1d7159a9.jpg",
-    descripcion: "Lote de Collares para Ellos Fútbol Plata 925"
-  },
-  {
-    id: 12,
+    id: 7,
     nombre: "Lote de Collares Luxury Tennis",
     categoria: "collares",
     material: "plata-nacional",
@@ -109,7 +64,7 @@ const productos = [
     descripcion: "Lote de Collares Luxury Tennis"
   },
   {
-    id: 13,
+    id: 8,
     nombre: "Lote de Collares Full Pink Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -118,7 +73,7 @@ const productos = [
     descripcion: "Lote de Collares Full Pink Plata 925"
   },
   {
-    id: 14,
+    id: 9,
     nombre: "Lote de Collares Coquette",
     categoria: "collares",
     material: "plata-nacional",
@@ -127,7 +82,7 @@ const productos = [
     descripcion: "Lote de Collares Coquette"
   },
   {
-    id: 15,
+    id: 10,
     nombre: "Lote 5 Rosarios Mixtos",
     categoria: "collares",
     material: "plata-nacional",
@@ -136,7 +91,7 @@ const productos = [
     descripcion: "Lote 5 Rosarios Mixtos"
   },
   {
-    id: 16,
+    id: 11,
     nombre: "Lote Punto de Luz",
     categoria: "collares",
     material: "plata-nacional",
@@ -145,26 +100,16 @@ const productos = [
     descripcion: "Lote Punto de Luz"
   },
   {
-    id: 17,
-    nombre: "Lote 5 Rosarios Mixtos Perla",
+    id: 12,
+    nombre: "Lote Collares Clásico Fútbol Plata 925",
     categoria: "collares",
     material: "plata-nacional",
-    precio: 37990,
-    imagen: "img/B5420D3A-AE08-4D73-B524-AC25F59A5319_87D438E6-51FF-4477-BC08-5633B1CD61EB.jpg",
-    descripcion: "Lote 5 Rosarios Mixtos Perla"
+    precio: 35990,
+    imagen: "img/2b7119a5-d23e-4572-89d4-4a803e69c8d3.jpg",
+    descripcion: "Lote Collares Clásico Fútbol Plata 925"
   },
   {
-    id: 18,
-    nombre: "Collar Luxury LV",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 35000,
-    imagen: "img/01c7d3e8-8497-4c54-962b-b2ab1a948890.jpg",
-    descripcion: "Collar Luxury LV",
-    opciones: [{"etiqueta":"Unitario","precio":49990},{"etiqueta":"Mayorista","precio":35000}]
-  },
-  {
-    id: 19,
+    id: 13,
     nombre: "Lote Animado",
     categoria: "collares",
     material: "plata-nacional",
@@ -173,7 +118,7 @@ const productos = [
     descripcion: "Lote Animado"
   },
   {
-    id: 20,
+    id: 14,
     nombre: "Lote 5 Rosarios Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -182,7 +127,7 @@ const productos = [
     descripcion: "Lote 5 Rosarios Plata 925"
   },
   {
-    id: 21,
+    id: 15,
     nombre: "Lote de Collares Microzircon",
     categoria: "collares",
     material: "plata-nacional",
@@ -191,7 +136,7 @@ const productos = [
     descripcion: "Lote de Collares Microzircon"
   },
   {
-    id: 22,
+    id: 16,
     nombre: "Lote de Collares con Letras",
     categoria: "collares",
     material: "plata-nacional",
@@ -200,7 +145,7 @@ const productos = [
     descripcion: "Lote de Collares con Letras"
   },
   {
-    id: 23,
+    id: 17,
     nombre: "Lote 4 Rosarios Largos",
     categoria: "collares",
     material: "plata-nacional",
@@ -209,7 +154,7 @@ const productos = [
     descripcion: "Lote 4 Rosarios Largos"
   },
   {
-    id: 24,
+    id: 18,
     nombre: "Lote 6 Rosarios Multicolor Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -218,7 +163,7 @@ const productos = [
     descripcion: "Lote 6 Rosarios Multicolor Plata 925"
   },
   {
-    id: 25,
+    id: 19,
     nombre: "Collar de Hombre Oro Goldfield 18K",
     categoria: "collares",
     material: "oro-goldfit",
@@ -227,16 +172,7 @@ const productos = [
     descripcion: "Collar de Hombre Oro Goldfield 18K"
   },
   {
-    id: 26,
-    nombre: "Lote de Collares Negros Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 26990,
-    imagen: "img/d4d56591-1c7a-418e-b8bf-8103082edaa2.jpg",
-    descripcion: "Lote de Collares Negros Plata 925"
-  },
-  {
-    id: 27,
+    id: 20,
     nombre: "Lote Barbie Pink Collares Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -245,16 +181,7 @@ const productos = [
     descripcion: "Lote Barbie Pink Collares Plata 925"
   },
   {
-    id: 28,
-    nombre: "Lote de Collares Celta Oro Laminado",
-    categoria: "collares",
-    material: "oro-goldfit",
-    precio: 24990,
-    imagen: "img/IMG_6209.jpg",
-    descripcion: "Lote de Collares Celta Oro Laminado"
-  },
-  {
-    id: 29,
+    id: 21,
     nombre: "Lote de Collares Trébol Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -263,7 +190,7 @@ const productos = [
     descripcion: "Lote de Collares Trébol Plata 925"
   },
   {
-    id: 30,
+    id: 22,
     nombre: "Lote de Collares Pink Dijes Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -272,7 +199,7 @@ const productos = [
     descripcion: "Lote de Collares Pink Dijes Plata 925"
   },
   {
-    id: 31,
+    id: 23,
     nombre: "Lote de Collares Blue Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -281,7 +208,7 @@ const productos = [
     descripcion: "Lote de Collares Blue Plata 925"
   },
   {
-    id: 32,
+    id: 24,
     nombre: "Lote de Collares Brillant Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -290,7 +217,7 @@ const productos = [
     descripcion: "Lote de Collares Brillant Plata 925"
   },
   {
-    id: 33,
+    id: 25,
     nombre: "Lote de Collares Pink Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -299,16 +226,7 @@ const productos = [
     descripcion: "Lote de Collares Pink Plata 925"
   },
   {
-    id: 34,
-    nombre: "Lote de Collares Red Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 23990,
-    imagen: "img/a1978f5b-39aa-4685-bcd3-eecba5f6be49.jpg",
-    descripcion: "Lote de Collares Red Plata 925"
-  },
-  {
-    id: 35,
+    id: 26,
     nombre: "Lote de Collares Coquette Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -317,7 +235,7 @@ const productos = [
     descripcion: "Lote de Collares Coquette Plata 925"
   },
   {
-    id: 36,
+    id: 27,
     nombre: "Lote de Collares Dijes Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -326,7 +244,7 @@ const productos = [
     descripcion: "Lote de Collares Dijes Plata 925"
   },
   {
-    id: 37,
+    id: 28,
     nombre: "Lote Collares Queen",
     categoria: "collares",
     material: "plata-nacional",
@@ -335,7 +253,7 @@ const productos = [
     descripcion: "Lote Collares Queen"
   },
   {
-    id: 38,
+    id: 29,
     nombre: "Lote de Collares Green Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -344,16 +262,7 @@ const productos = [
     descripcion: "Lote de Collares Green Plata 925"
   },
   {
-    id: 39,
-    nombre: "Lote Full Brillo Collares Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 22990,
-    imagen: "img/202dc21d-05e1-4601-884e-a54b56890aaf.jpg",
-    descripcion: "Lote Full Brillo Collares Plata 925"
-  },
-  {
-    id: 40,
+    id: 30,
     nombre: "Lote de Collares Green Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -362,7 +271,7 @@ const productos = [
     descripcion: "Lote de Collares Green Plata 925"
   },
   {
-    id: 41,
+    id: 31,
     nombre: "Lote de Collares Mouse Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -371,16 +280,7 @@ const productos = [
     descripcion: "Lote de Collares Mouse Plata 925"
   },
   {
-    id: 42,
-    nombre: "Lote de Collares Red Dijes Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 22990,
-    imagen: "img/f66d9ea7-abd0-4191-8889-b7e015e9af7f.jpg",
-    descripcion: "Lote de Collares Red Dijes Plata 925"
-  },
-  {
-    id: 43,
+    id: 32,
     nombre: "Lote de Collares Blue Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -389,7 +289,7 @@ const productos = [
     descripcion: "Lote de Collares Blue Plata 925"
   },
   {
-    id: 44,
+    id: 33,
     nombre: "Lote de Collares Disney",
     categoria: "collares",
     material: "plata-nacional",
@@ -398,7 +298,7 @@ const productos = [
     descripcion: "Lote de Collares Disney"
   },
   {
-    id: 45,
+    id: 34,
     nombre: "Lote de Collares Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -407,7 +307,7 @@ const productos = [
     descripcion: "Lote de Collares Plata 925"
   },
   {
-    id: 46,
+    id: 35,
     nombre: "Lote 4 Rosarios Colores Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -416,7 +316,7 @@ const productos = [
     descripcion: "Lote 4 Rosarios Colores Plata 925"
   },
   {
-    id: 47,
+    id: 36,
     nombre: "Lote de Collares Dijes Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -425,7 +325,7 @@ const productos = [
     descripcion: "Lote de Collares Dijes Plata 925"
   },
   {
-    id: 48,
+    id: 37,
     nombre: "Lote de Collares Figuras Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -434,16 +334,7 @@ const productos = [
     descripcion: "Lote de Collares Figuras Plata 925"
   },
   {
-    id: 49,
-    nombre: "Lote de Collares Dijes Rojo Plata 925",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 20990,
-    imagen: "img/c2798ab2-150a-42f9-84a6-f01ea6f309c1.jpg",
-    descripcion: "Lote de Collares Dijes Rojo Plata 925"
-  },
-  {
-    id: 50,
+    id: 38,
     nombre: "Lote de Rosarios",
     categoria: "collares",
     material: "plata-nacional",
@@ -452,7 +343,7 @@ const productos = [
     descripcion: "Lote de Rosarios"
   },
   {
-    id: 51,
+    id: 39,
     nombre: "Lote Puntos de Luz (6 unidades)",
     categoria: "collares",
     material: "plata-nacional",
@@ -461,7 +352,7 @@ const productos = [
     descripcion: "Lote Puntos de Luz (6 unidades)"
   },
   {
-    id: 52,
+    id: 40,
     nombre: "Lote de Collares Red",
     categoria: "collares",
     material: "plata-nacional",
@@ -470,7 +361,7 @@ const productos = [
     descripcion: "Lote de Collares Red"
   },
   {
-    id: 53,
+    id: 41,
     nombre: "Lote de Collares Pink Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -479,7 +370,7 @@ const productos = [
     descripcion: "Lote de Collares Pink Plata 925"
   },
   {
-    id: 54,
+    id: 42,
     nombre: "Cadena en Oro Goldfield Italiano 18K",
     categoria: "collares",
     material: "oro-goldfit",
@@ -488,7 +379,7 @@ const productos = [
     descripcion: "Cadena en Oro Goldfield Italiano 18K"
   },
   {
-    id: 55,
+    id: 43,
     nombre: "Rosarios Exclusivos",
     categoria: "collares",
     material: "plata-nacional",
@@ -497,7 +388,7 @@ const productos = [
     descripcion: "Rosarios Exclusivos"
   },
   {
-    id: 56,
+    id: 44,
     nombre: "Lote de Puntos de Luz",
     categoria: "collares",
     material: "plata-nacional",
@@ -506,16 +397,7 @@ const productos = [
     descripcion: "Lote de Puntos de Luz"
   },
   {
-    id: 57,
-    nombre: "Lote de Denarios",
-    categoria: "collares",
-    material: "plata-nacional",
-    precio: 16900,
-    imagen: "img/045ff63c-1ffc-405c-a09a-511bfd025499.jpg",
-    descripcion: "Lote de Denarios"
-  },
-  {
-    id: 58,
+    id: 45,
     nombre: "Mini Lote Emprendedor — $14.990",
     categoria: "collares",
     material: "plata-nacional",
@@ -524,7 +406,7 @@ const productos = [
     descripcion: "Mini Lote Emprendedor — $14.990"
   },
   {
-    id: 59,
+    id: 46,
     nombre: "Lote Cajita Flash Denarios",
     categoria: "collares",
     material: "oro-goldfit",
@@ -533,7 +415,7 @@ const productos = [
     descripcion: "Lote Cajita Flash Denarios"
   },
   {
-    id: 60,
+    id: 47,
     nombre: "Lote 2 Rosarios Plata 925",
     categoria: "collares",
     material: "plata-nacional",
@@ -542,7 +424,7 @@ const productos = [
     descripcion: "Lote 2 Rosarios Plata 925"
   },
   {
-    id: 61,
+    id: 48,
     nombre: "Medio Kilo de Pulseras de Hombre",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -551,16 +433,7 @@ const productos = [
     descripcion: "Medio Kilo de Pulseras de Hombre"
   },
   {
-    id: 62,
-    nombre: "Lote 40 Pulseras",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 65900,
-    imagen: "img/C01DEC05-F92D-4CF9-91F0-349C4C1C2FE5_D10CC16F-0FF6-4B3A-9F67-72E41A2F9211.jpg",
-    descripcion: "Lote 40 Pulseras"
-  },
-  {
-    id: 63,
+    id: 49,
     nombre: "Super Lote de Pulseras Luxury Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -569,7 +442,7 @@ const productos = [
     descripcion: "Super Lote de Pulseras Luxury Plata 925"
   },
   {
-    id: 64,
+    id: 50,
     nombre: "Lote de Pulseras para Ellos Oro Goldfield 18K",
     categoria: "pulseras",
     material: "oro-goldfit",
@@ -578,16 +451,7 @@ const productos = [
     descripcion: "Lote de Pulseras para Ellos Oro Goldfield 18K"
   },
   {
-    id: 65,
-    nombre: "Lote Pulseras de Hombre Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 55990,
-    imagen: "img/e5d5adf8-61b9-48f6-8570-4cfbb65a496f.jpg",
-    descripcion: "Lote Pulseras de Hombre Plata 925"
-  },
-  {
-    id: 66,
+    id: 51,
     nombre: "Lote de Pulseras Hombre Variado",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -596,16 +460,7 @@ const productos = [
     descripcion: "Lote de Pulseras Hombre Variado"
   },
   {
-    id: 67,
-    nombre: "Lote de Pulseras Mujer Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 43500,
-    imagen: "img/c2788cd7-c0b1-4c9b-bd74-d1e131c151ec.jpg",
-    descripcion: "Lote de Pulseras Mujer Plata 925"
-  },
-  {
-    id: 68,
+    id: 52,
     nombre: "Lote de Pulseras Love Luxury Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -614,16 +469,7 @@ const productos = [
     descripcion: "Lote de Pulseras Love Luxury Plata 925"
   },
   {
-    id: 69,
-    nombre: "Lote de Pulseras Mixtas Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 41900,
-    imagen: "img/8e6aaaa9-94ae-4e60-b019-03441b88b24e.jpg",
-    descripcion: "Lote de Pulseras Mixtas Plata 925"
-  },
-  {
-    id: 70,
+    id: 53,
     nombre: "Lote de Pulseras Surtido Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -632,7 +478,7 @@ const productos = [
     descripcion: "Lote de Pulseras Surtido Plata 925"
   },
   {
-    id: 71,
+    id: 54,
     nombre: "Lote Pulseras de Hombre Oro Goldfield 18K",
     categoria: "pulseras",
     material: "oro-goldfit",
@@ -641,7 +487,7 @@ const productos = [
     descripcion: "Lote Pulseras de Hombre Oro Goldfield 18K"
   },
   {
-    id: 72,
+    id: 55,
     nombre: "Lote de Pulseras de Hombre Premium",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -650,7 +496,7 @@ const productos = [
     descripcion: "Lote de Pulseras de Hombre Premium"
   },
   {
-    id: 73,
+    id: 56,
     nombre: "Lote 9 Pulseras de Letras Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -659,7 +505,7 @@ const productos = [
     descripcion: "Lote 9 Pulseras de Letras Plata 925"
   },
   {
-    id: 74,
+    id: 57,
     nombre: "Lote de Pulseras Brillant",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -668,61 +514,16 @@ const productos = [
     descripcion: "Lote de Pulseras Brillant"
   },
   {
-    id: 75,
-    nombre: "Lote Pulseras para Ellos + Pulsera Oro Goldfield",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 37990,
-    imagen: "img/f2353e35-62c3-4a84-a5be-0944e40c419e.jpg",
-    descripcion: "Lote Pulseras para Ellos + Pulsera Oro Goldfield"
-  },
-  {
-    id: 76,
-    nombre: "Lote de Pulseras Mixtas Surtido Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 37500,
-    imagen: "img/d3a2dbff-1ad6-4fce-9e24-3ad514547b78.jpg",
-    descripcion: "Lote de Pulseras Mixtas Surtido Plata 925"
-  },
-  {
-    id: 77,
-    nombre: "Lote Pulseras Mixtas",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 36900,
-    imagen: "img/6a2d8df5-75f0-4943-b2ea-a696bc4a14bf.jpg",
-    descripcion: "Lote Pulseras Mixtas"
-  },
-  {
-    id: 78,
-    nombre: "Lote Pulseras Hombre Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 34990,
-    imagen: "img/e312438f-22c7-43cf-b77d-a6c1d6c0cad0.jpg",
-    descripcion: "Lote Pulseras Hombre Plata 925"
-  },
-  {
-    id: 79,
-    nombre: "Lote de Pulseras Hombre — $32.990",
+    id: 58,
+    nombre: "Lote Pulseras Variadas Colores Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
     precio: 32990,
-    imagen: "img/0bef8fcb-fbc5-47e7-b3bb-efd3706f368f.jpg",
-    descripcion: "Lote de Pulseras Hombre — $32.990"
+    imagen: "img/bfe91e78-3724-4a92-a412-492d19f5238f.jpg",
+    descripcion: "Lote Pulseras Variadas Colores Plata 925"
   },
   {
-    id: 80,
-    nombre: "Lote de Pulseras Oro Goldfield 18k — $32.990",
-    categoria: "pulseras",
-    material: "oro-goldfit",
-    precio: 32990,
-    imagen: "img/8b9dc60e-0671-4955-a5d6-1b9a68b7a1f6.jpg",
-    descripcion: "Lote de Pulseras Oro Goldfield 18k — $32.990"
-  },
-  {
-    id: 81,
+    id: 59,
     nombre: "Lote Pulseras Exclusivas Colores",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -731,7 +532,7 @@ const productos = [
     descripcion: "Lote Pulseras Exclusivas Colores"
   },
   {
-    id: 82,
+    id: 60,
     nombre: "Lote Pulseras Cadenas",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -740,7 +541,7 @@ const productos = [
     descripcion: "Lote Pulseras Cadenas"
   },
   {
-    id: 83,
+    id: 61,
     nombre: "Lote de Pulseras Microzircon",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -749,7 +550,7 @@ const productos = [
     descripcion: "Lote de Pulseras Microzircon"
   },
   {
-    id: 84,
+    id: 62,
     nombre: "Lote de Pulseras Luxury Ajustables Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -758,7 +559,7 @@ const productos = [
     descripcion: "Lote de Pulseras Luxury Ajustables Plata 925"
   },
   {
-    id: 85,
+    id: 63,
     nombre: "Lote Pulseras Micro Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -767,16 +568,16 @@ const productos = [
     descripcion: "Lote Pulseras Micro Plata 925"
   },
   {
-    id: 86,
-    nombre: "Lote de Pulseras Hombre — $28.990",
+    id: 64,
+    nombre: "Lote Pulseras para Ellos Cordón Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
-    precio: 28990,
-    imagen: "img/1d9ff6c1-0f0d-4cfd-b3f1-f0d580035722.jpg",
-    descripcion: "Lote de Pulseras Hombre — $28.990"
+    precio: 29990,
+    imagen: "img/03dd36b3-a076-4bad-864d-2b75913d09e3.jpg",
+    descripcion: "Lote Pulseras para Ellos Cordón Plata 925"
   },
   {
-    id: 87,
+    id: 65,
     nombre: "Lote de Pulseras Oro Goldfield y Plata",
     categoria: "pulseras",
     material: "oro-goldfit",
@@ -785,25 +586,7 @@ const productos = [
     descripcion: "Lote de Pulseras Oro Goldfield y Plata"
   },
   {
-    id: 88,
-    nombre: "Lote Pulseras Cartier",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 26990,
-    imagen: "img/34e34bff-8c00-469b-990f-bb02fd347e54.jpg",
-    descripcion: "Lote Pulseras Cartier"
-  },
-  {
-    id: 89,
-    nombre: "Lote Pulseras Hombre Variado",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 25990,
-    imagen: "img/99128483-6f81-4340-b031-0af1432c72f9.jpg",
-    descripcion: "Lote Pulseras Hombre Variado"
-  },
-  {
-    id: 90,
+    id: 66,
     nombre: "Lote Pulseras de Hombre + Pulsera Oro Goldfield",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -812,7 +595,16 @@ const productos = [
     descripcion: "Lote Pulseras de Hombre + Pulsera Oro Goldfield"
   },
   {
-    id: 91,
+    id: 67,
+    nombre: "Lote Pulseras Full Pink Plata 925",
+    categoria: "pulseras",
+    material: "plata-nacional",
+    precio: 25990,
+    imagen: "img/87834058-f462-4554-8d23-e3be91f54bea.jpg",
+    descripcion: "Lote Pulseras Full Pink Plata 925"
+  },
+  {
+    id: 68,
     nombre: "Lote Pulseras Cadena Plata",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -821,7 +613,7 @@ const productos = [
     descripcion: "Lote Pulseras Cadena Plata"
   },
   {
-    id: 92,
+    id: 69,
     nombre: "Lote de Pulseras Blue Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -830,25 +622,7 @@ const productos = [
     descripcion: "Lote de Pulseras Blue Plata 925"
   },
   {
-    id: 93,
-    nombre: "Lote Emprendedor de Pulseras",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 24990,
-    imagen: "img/0103ece2-e0e0-4e3f-9ad3-67c5ed44830f.jpg",
-    descripcion: "Lote Emprendedor de Pulseras"
-  },
-  {
-    id: 94,
-    nombre: "Lote de Pulseras Oro Goldfield — $24.990",
-    categoria: "pulseras",
-    material: "oro-goldfit",
-    precio: 24990,
-    imagen: "img/050139a4-dc48-4209-8e7a-faba56920474.jpg",
-    descripcion: "Lote de Pulseras Oro Goldfield — $24.990"
-  },
-  {
-    id: 95,
+    id: 70,
     nombre: "Lote de Pulseras Full Micro",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -857,16 +631,16 @@ const productos = [
     descripcion: "Lote de Pulseras Full Micro"
   },
   {
-    id: 96,
-    nombre: "Lote de Pulseras Mujer con Oro Goldfield",
+    id: 71,
+    nombre: "Lote Pulseras Mujer Colores Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
-    precio: 24990,
-    imagen: "img/b8c6c072-2ce8-4100-b0fb-e34c87458b83.jpg",
-    descripcion: "Lote de Pulseras Mujer con Oro Goldfield"
+    precio: 24500,
+    imagen: "img/a999f51c-972c-46b8-bbc4-7ab6b3673567.jpg",
+    descripcion: "Lote Pulseras Mujer Colores Plata 925"
   },
   {
-    id: 97,
+    id: 72,
     nombre: "Pulseras de Hombre con Pulsera Oro Goldfield",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -875,34 +649,16 @@ const productos = [
     descripcion: "Pulseras de Hombre con Pulsera Oro Goldfield"
   },
   {
-    id: 98,
-    nombre: "Lote de Pulseras Pink Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 23990,
-    imagen: "img/23ec601b-7f3a-4518-8848-8fb8d7818619.jpg",
-    descripcion: "Lote de Pulseras Pink Plata 925"
-  },
-  {
-    id: 99,
-    nombre: "Lote de Pulseras Mujer",
+    id: 73,
+    nombre: "Lote Pulseras Black Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
     precio: 23900,
-    imagen: "img/001c3547-50f0-4aca-ac1c-18fcd6177d9f.jpg",
-    descripcion: "Lote de Pulseras Mujer"
+    imagen: "img/a791a4f8-8d23-49c1-8f08-e4d2d5089b6a.jpg",
+    descripcion: "Lote Pulseras Black Plata 925"
   },
   {
-    id: 100,
-    nombre: "Lote de Pulseras Lux",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 22990,
-    imagen: "img/05d3aa9a-b2ff-409d-a6ce-ec993fb281e8.jpg",
-    descripcion: "Lote de Pulseras Lux"
-  },
-  {
-    id: 101,
+    id: 74,
     nombre: "Lote de Pulseras Colores Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -911,16 +667,7 @@ const productos = [
     descripcion: "Lote de Pulseras Colores Plata 925"
   },
   {
-    id: 102,
-    nombre: "Lote de Pulseras Oro Goldfield Perlas",
-    categoria: "pulseras",
-    material: "oro-goldfit",
-    precio: 22990,
-    imagen: "img/553b0000-ef34-4574-9a27-baaf18a4d2be.jpg",
-    descripcion: "Lote de Pulseras Oro Goldfield Perlas"
-  },
-  {
-    id: 103,
+    id: 75,
     nombre: "Lote de Pulseras Pink Dijes Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -929,7 +676,7 @@ const productos = [
     descripcion: "Lote de Pulseras Pink Dijes Plata 925"
   },
   {
-    id: 104,
+    id: 76,
     nombre: "Lote de Pulseras Love Lux Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -938,16 +685,7 @@ const productos = [
     descripcion: "Lote de Pulseras Love Lux Plata 925"
   },
   {
-    id: 105,
-    nombre: "Lote de Pulseras Ojo Turco Celeste Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 22000,
-    imagen: "img/f3b212d0-f493-4ca5-94c6-dfc71d1d2387.jpg",
-    descripcion: "Lote de Pulseras Ojo Turco Celeste Plata 925"
-  },
-  {
-    id: 106,
+    id: 77,
     nombre: "Lote de Pulseras Rosadas Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -956,7 +694,7 @@ const productos = [
     descripcion: "Lote de Pulseras Rosadas Plata 925"
   },
   {
-    id: 107,
+    id: 78,
     nombre: "Lote de Pulseras Corazón Azul Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -965,7 +703,16 @@ const productos = [
     descripcion: "Lote de Pulseras Corazón Azul Plata 925"
   },
   {
-    id: 108,
+    id: 79,
+    nombre: "Lote Pulseras Encanto Plata 925",
+    categoria: "pulseras",
+    material: "plata-nacional",
+    precio: 21990,
+    imagen: "img/9dba558e-455b-490e-89c0-03be87cf973f.jpg",
+    descripcion: "Lote Pulseras Encanto Plata 925"
+  },
+  {
+    id: 80,
     nombre: "Lote de Pulseras Dijes Colores Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -974,16 +721,7 @@ const productos = [
     descripcion: "Lote de Pulseras Dijes Colores Plata 925"
   },
   {
-    id: 109,
-    nombre: "Lote de Pulseras Love Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 20990,
-    imagen: "img/313bed88-1b1a-42d8-87cc-cfc1c0f236ab.jpg",
-    descripcion: "Lote de Pulseras Love Plata 925"
-  },
-  {
-    id: 110,
+    id: 81,
     nombre: "Lote de Pulseras Pink Figuras Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -992,7 +730,7 @@ const productos = [
     descripcion: "Lote de Pulseras Pink Figuras Plata 925"
   },
   {
-    id: 111,
+    id: 82,
     nombre: "Lote de Pulseras Ojo Turco Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1001,7 +739,7 @@ const productos = [
     descripcion: "Lote de Pulseras Ojo Turco Plata 925"
   },
   {
-    id: 112,
+    id: 83,
     nombre: "Lote de Pulseras Colorido Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1010,7 +748,7 @@ const productos = [
     descripcion: "Lote de Pulseras Colorido Plata 925"
   },
   {
-    id: 113,
+    id: 84,
     nombre: "Lote 5 Pulseras con Letras Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1019,25 +757,7 @@ const productos = [
     descripcion: "Lote 5 Pulseras con Letras Plata 925"
   },
   {
-    id: 114,
-    nombre: "Lote de Pulseras Mixto Oro Goldfield",
-    categoria: "pulseras",
-    material: "oro-goldfit",
-    precio: 20500,
-    imagen: "img/91e8974d-ba37-4937-a309-3cf936471de8.jpg",
-    descripcion: "Lote de Pulseras Mixto Oro Goldfield"
-  },
-  {
-    id: 115,
-    nombre: "Lote de Pulseras Oro Goldfield 18K — $20.000",
-    categoria: "pulseras",
-    material: "oro-goldfit",
-    precio: 20000,
-    imagen: "img/fcaa36d6-9983-4e92-b88f-a03f35fd018d.jpg",
-    descripcion: "Lote de Pulseras Oro Goldfield 18K — $20.000"
-  },
-  {
-    id: 116,
+    id: 85,
     nombre: "Lote de Pulseras Cristal Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1046,7 +766,7 @@ const productos = [
     descripcion: "Lote de Pulseras Cristal Plata 925"
   },
   {
-    id: 117,
+    id: 86,
     nombre: "Lote Pulseras de Hombre Figaro 3mm",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1056,7 +776,7 @@ const productos = [
     opciones: [{"etiqueta":"10 unidades","precio":19990},{"etiqueta":"20 unidades","precio":35000}]
   },
   {
-    id: 118,
+    id: 87,
     nombre: "Combi Pololos (2 pulseras + cajas)",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1065,7 +785,7 @@ const productos = [
     descripcion: "Combi Pololos (2 pulseras + cajas)"
   },
   {
-    id: 119,
+    id: 88,
     nombre: "Lote de Pulseras Nude Plata 925",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1074,25 +794,7 @@ const productos = [
     descripcion: "Lote de Pulseras Nude Plata 925"
   },
   {
-    id: 120,
-    nombre: "Lote de Pulseras Negras Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 19990,
-    imagen: "img/2eb35d89-364e-4830-b17d-1f7d284b7146.jpg",
-    descripcion: "Lote de Pulseras Negras Plata 925"
-  },
-  {
-    id: 121,
-    nombre: "Lote de Pulseras Black Plata 925",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 19990,
-    imagen: "img/651b5ce5-db5a-4f22-a853-da30e04caa0b.jpg",
-    descripcion: "Lote de Pulseras Black Plata 925"
-  },
-  {
-    id: 122,
+    id: 89,
     nombre: "Lote de Pulseras Oro Goldfield Tulipán",
     categoria: "pulseras",
     material: "oro-goldfit",
@@ -1101,7 +803,7 @@ const productos = [
     descripcion: "Lote de Pulseras Oro Goldfield Tulipán"
   },
   {
-    id: 123,
+    id: 90,
     nombre: "Combi Pololos Gotas (2 pulseras + cajas)",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1110,7 +812,7 @@ const productos = [
     descripcion: "Combi Pololos Gotas (2 pulseras + cajas)"
   },
   {
-    id: 124,
+    id: 91,
     nombre: "Oferta para Ellos Pulseras",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1119,7 +821,7 @@ const productos = [
     descripcion: "Oferta para Ellos Pulseras"
   },
   {
-    id: 125,
+    id: 92,
     nombre: "Oferta 10 Pulseras Corazon",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1128,7 +830,7 @@ const productos = [
     descripcion: "Oferta 10 Pulseras Corazon"
   },
   {
-    id: 126,
+    id: 93,
     nombre: "5 Pulseras Elasticadas (Oferta)",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1137,7 +839,7 @@ const productos = [
     descripcion: "5 Pulseras Elasticadas (Oferta)"
   },
   {
-    id: 127,
+    id: 94,
     nombre: "Pulseras Pandora",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1147,7 +849,7 @@ const productos = [
     opciones: [{"etiqueta":"1 unidad","precio":8900},{"etiqueta":"2 unidades","precio":15900},{"etiqueta":"3 unidades","precio":22900},{"etiqueta":"5 unidades","precio":32900}]
   },
   {
-    id: 128,
+    id: 95,
     nombre: "Mini Lote Emprendedor — $5.990",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1156,7 +858,7 @@ const productos = [
     descripcion: "Mini Lote Emprendedor — $5.990"
   },
   {
-    id: 129,
+    id: 96,
     nombre: "Pulseras de Protección Plata Italiana",
     categoria: "pulseras",
     material: "plata-italiana",
@@ -1165,7 +867,7 @@ const productos = [
     descripcion: "Pulseras de Protección Plata Italiana"
   },
   {
-    id: 130,
+    id: 97,
     nombre: "Pulsera Ojitos de Colores",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1174,7 +876,7 @@ const productos = [
     descripcion: "Pulsera Ojitos de Colores"
   },
   {
-    id: 131,
+    id: 98,
     nombre: "Pulsera de Perlas y Cadena",
     categoria: "pulseras",
     material: "plata-nacional",
@@ -1183,34 +885,7 @@ const productos = [
     descripcion: "Pulsera de Perlas y Cadena"
   },
   {
-    id: 132,
-    nombre: "Pulsera Medallas Caladas de Flores",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 2500,
-    imagen: "img/385a2158-ae15-4822-83fc-606db3f5cc89.jpg",
-    descripcion: "Pulsera Medallas Caladas de Flores"
-  },
-  {
-    id: 133,
-    nombre: "Pulsera Bolitas Diamantadas",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 2300,
-    imagen: "img/8dba27d2-b58d-4a80-b86e-2f4b1bf8c6dd.jpg",
-    descripcion: "Pulsera Bolitas Diamantadas"
-  },
-  {
-    id: 134,
-    nombre: "Pulsera Medalla Calada de Flores",
-    categoria: "pulseras",
-    material: "plata-nacional",
-    precio: 1900,
-    imagen: "img/87cefab7-09aa-435d-918a-4e93e215ef44.jpg",
-    descripcion: "Pulsera Medalla Calada de Flores"
-  },
-  {
-    id: 135,
+    id: 99,
     nombre: "Pulsera Cartier 3x1 Plata Italiana 925",
     categoria: "pulseras",
     material: "plata-italiana",
@@ -1219,7 +894,7 @@ const productos = [
     descripcion: "Pulsera Cartier 3x1 Plata Italiana 925"
   },
   {
-    id: 136,
+    id: 100,
     nombre: "Lote 65 Pares de Aros Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1228,7 +903,16 @@ const productos = [
     descripcion: "Lote 65 Pares de Aros Plata 925"
   },
   {
-    id: 137,
+    id: 101,
+    nombre: "Super Lote Aritos Pegados (65 Pares) Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 129990,
+    imagen: "img/38a4de2f-e42e-4bab-95d6-664370e40419.jpg",
+    descripcion: "Super Lote Aritos Pegados (65 Pares) Plata 925"
+  },
+  {
+    id: 102,
     nombre: "Lote Argollas Oro Goldfit Italiano 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1237,7 +921,7 @@ const productos = [
     descripcion: "Lote Argollas Oro Goldfit Italiano 18K"
   },
   {
-    id: 138,
+    id: 103,
     nombre: "Lote de Argollas Oro Goldfield 18K — $29.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1246,7 +930,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield 18K — $29.990"
   },
   {
-    id: 139,
+    id: 104,
     nombre: "Lote de Argollas Oro Goldfield Ojo",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1255,7 +939,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield Ojo"
   },
   {
-    id: 140,
+    id: 105,
     nombre: "Lote de Aritos Oro Goldfield 18K — Desde $27.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1265,7 +949,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":28990},{"etiqueta":"Fila 2","precio":27990},{"etiqueta":"Fila 3","precio":27990},{"etiqueta":"Fila 4","precio":31990}]
   },
   {
-    id: 141,
+    id: 106,
     nombre: "Lote de Aritos Largos y Pegados Oro Goldfield 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1274,7 +958,16 @@ const productos = [
     descripcion: "Lote de Aritos Largos y Pegados Oro Goldfield 18K"
   },
   {
-    id: 142,
+    id: 107,
+    nombre: "Lote Aritos Largos Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 27990,
+    imagen: "img/b2764a30-87cd-4f37-bf8f-fcef5a376a9d.jpg",
+    descripcion: "Lote Aritos Largos Plata 925"
+  },
+  {
+    id: 108,
     nombre: "Lote Aros Enroscados Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1283,7 +976,16 @@ const productos = [
     descripcion: "Lote Aros Enroscados Plata 925"
   },
   {
-    id: 143,
+    id: 109,
+    nombre: "Lote Argollas + Aros Largos Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 26990,
+    imagen: "img/d96128d2-f94f-4417-8a9c-3007c4721546.jpg",
+    descripcion: "Lote Argollas + Aros Largos Plata 925"
+  },
+  {
+    id: 110,
     nombre: "Lote de Aritos Oro Goldfield 18K — Desde $25.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1293,7 +995,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":25990},{"etiqueta":"Fila 2","precio":26990},{"etiqueta":"Fila 3","precio":25990},{"etiqueta":"Fila 4","precio":27990}]
   },
   {
-    id: 144,
+    id: 111,
     nombre: "Lote de Argollas Oro Goldfield 18K Corazon — $25.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1302,7 +1004,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield 18K Corazon — $25.990"
   },
   {
-    id: 145,
+    id: 112,
     nombre: "Lote de Pelotitas Goldfield Italiano 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1311,7 +1013,7 @@ const productos = [
     descripcion: "Lote de Pelotitas Goldfield Italiano 18K"
   },
   {
-    id: 146,
+    id: 113,
     nombre: "Lote de Argollas Oro Goldfield 18K — $24.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1320,7 +1022,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield 18K — $24.990"
   },
   {
-    id: 147,
+    id: 114,
     nombre: "Lote de Argollas Oro Goldfield 18K Corazon — $24.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1329,16 +1031,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield 18K Corazon — $24.990"
   },
   {
-    id: 148,
-    nombre: "Lote de Argollas Figuras Plata 925",
-    categoria: "aros",
-    material: "plata-nacional",
-    precio: 24990,
-    imagen: "img/8bae6414-f2c7-4b4e-8bac-93062371b799.jpg",
-    descripcion: "Lote de Argollas Figuras Plata 925"
-  },
-  {
-    id: 149,
+    id: 115,
     nombre: "Lote de Aritos Pegados y Argollas Oro Goldfield 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1348,7 +1041,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":25990},{"etiqueta":"Fila 2","precio":23990},{"etiqueta":"Fila 3","precio":23990},{"etiqueta":"Fila 4","precio":23990}]
   },
   {
-    id: 150,
+    id: 116,
     nombre: "Lote de Argollas Dijes Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1357,7 +1050,16 @@ const productos = [
     descripcion: "Lote de Argollas Dijes Plata 925"
   },
   {
-    id: 151,
+    id: 117,
+    nombre: "Lote Argollas Disney Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 23990,
+    imagen: "img/7918c951-ec59-4dce-897f-debd2537da92.jpg",
+    descripcion: "Lote Argollas Disney Plata 925"
+  },
+  {
+    id: 118,
     nombre: "Lote de Argollas Oro Goldfield 18K — $22.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1366,25 +1068,16 @@ const productos = [
     descripcion: "Lote de Argollas Oro Goldfield 18K — $22.990"
   },
   {
-    id: 152,
-    nombre: "Lote de Argollas y Aros Largos Plata 925",
+    id: 119,
+    nombre: "Lote Argollas Variadas Plata 925",
     categoria: "aros",
     material: "plata-nacional",
     precio: 22990,
-    imagen: "img/a4e27026-d749-490e-acee-09cc12dfb44b.jpg",
-    descripcion: "Lote de Argollas y Aros Largos Plata 925"
+    imagen: "img/3d8469b7-49e6-42f8-85ab-0ca8bbd3a499.jpg",
+    descripcion: "Lote Argollas Variadas Plata 925"
   },
   {
-    id: 153,
-    nombre: "Lote de Aritos Pegados Mariposa Plata 925",
-    categoria: "aros",
-    material: "plata-nacional",
-    precio: 21990,
-    imagen: "img/121200aa-1829-48ef-94ef-0276f487932a.jpg",
-    descripcion: "Lote de Aritos Pegados Mariposa Plata 925"
-  },
-  {
-    id: 154,
+    id: 120,
     nombre: "Lote de Aritos Figuras Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1393,7 +1086,7 @@ const productos = [
     descripcion: "Lote de Aritos Figuras Plata 925"
   },
   {
-    id: 155,
+    id: 121,
     nombre: "Lote de Aritos Pink Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1402,7 +1095,7 @@ const productos = [
     descripcion: "Lote de Aritos Pink Plata 925"
   },
   {
-    id: 156,
+    id: 122,
     nombre: "Lote de Aritos Pegados Flor Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1411,7 +1104,7 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Flor Plata 925"
   },
   {
-    id: 157,
+    id: 123,
     nombre: "Lote de Aritos Mariposa Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1420,7 +1113,16 @@ const productos = [
     descripcion: "Lote de Aritos Mariposa Plata 925"
   },
   {
-    id: 158,
+    id: 124,
+    nombre: "Lote Aritos Love Coquette Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 21990,
+    imagen: "img/d17be98a-72d9-45b9-b33a-069c44d379b0.jpg",
+    descripcion: "Lote Aritos Love Coquette Plata 925"
+  },
+  {
+    id: 125,
     nombre: "Lote Aros de Colores (13 pares)",
     categoria: "aros",
     material: "plata-nacional",
@@ -1429,7 +1131,7 @@ const productos = [
     descripcion: "Lote Aros de Colores (13 pares)"
   },
   {
-    id: 159,
+    id: 126,
     nombre: "Lote de Aritos Pegados Variado",
     categoria: "aros",
     material: "plata-nacional",
@@ -1439,7 +1141,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":20990},{"etiqueta":"Fila 2","precio":21990},{"etiqueta":"Fila 3","precio":20990},{"etiqueta":"Fila 4","precio":23990}]
   },
   {
-    id: 160,
+    id: 127,
     nombre: "Lote de Argollas y Aros Oro Goldfield 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1448,7 +1150,7 @@ const productos = [
     descripcion: "Lote de Argollas y Aros Oro Goldfield 18K"
   },
   {
-    id: 161,
+    id: 128,
     nombre: "Lote de Aros Oro Goldfield 18K Mixto",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1457,7 +1159,7 @@ const productos = [
     descripcion: "Lote de Aros Oro Goldfield 18K Mixto"
   },
   {
-    id: 162,
+    id: 129,
     nombre: "Lote de Aritos Pegados Figuras Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1466,7 +1168,7 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Figuras Plata 925"
   },
   {
-    id: 163,
+    id: 130,
     nombre: "Lote de Aritos Esmeralda Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1475,7 +1177,7 @@ const productos = [
     descripcion: "Lote de Aritos Esmeralda Plata 925"
   },
   {
-    id: 164,
+    id: 131,
     nombre: "Lote de Aritos Pegados Variados Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1484,7 +1186,7 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Variados Plata 925"
   },
   {
-    id: 165,
+    id: 132,
     nombre: "Lote de Aritos Pegados Mariposa Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1493,7 +1195,16 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Mariposa Plata 925"
   },
   {
-    id: 166,
+    id: 133,
+    nombre: "Lote Aritos Pegados Love Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 20900,
+    imagen: "img/a369a809-068a-43a7-be53-9f66c5aaec61.jpg",
+    descripcion: "Lote Aritos Pegados Love Plata 925"
+  },
+  {
+    id: 134,
     nombre: "Aritos Pegados para Ellos o Ellas Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1502,7 +1213,7 @@ const productos = [
     descripcion: "Aritos Pegados para Ellos o Ellas Plata 925"
   },
   {
-    id: 167,
+    id: 135,
     nombre: "Lote Aros Colores",
     categoria: "aros",
     material: "plata-nacional",
@@ -1511,7 +1222,7 @@ const productos = [
     descripcion: "Lote Aros Colores"
   },
   {
-    id: 168,
+    id: 136,
     nombre: "Lote de Aritos Oro Goldfield 18K — Desde $19.990",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1521,7 +1232,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":19990},{"etiqueta":"Fila 2","precio":24990},{"etiqueta":"Fila 3","precio":22990},{"etiqueta":"Fila 4","precio":22990}]
   },
   {
-    id: 169,
+    id: 137,
     nombre: "Lote de Aritos Pegados Blanco Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1530,7 +1241,25 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Blanco Plata 925"
   },
   {
-    id: 170,
+    id: 138,
+    nombre: "Lote Argollas y Aros Corazón Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 19990,
+    imagen: "img/d3821c82-b699-479a-8a8b-40f14217ee6d.jpg",
+    descripcion: "Lote Argollas y Aros Corazón Plata 925"
+  },
+  {
+    id: 139,
+    nombre: "Lote Aros + Argollas Love Plata 925",
+    categoria: "aros",
+    material: "plata-nacional",
+    precio: 19990,
+    imagen: "img/f61b99c5-d831-45bd-8c0b-8c0d65e3bee8.jpg",
+    descripcion: "Lote Aros + Argollas Love Plata 925"
+  },
+  {
+    id: 140,
     nombre: "Lote de Argollas y Aros Oro Goldfield",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1539,7 +1268,7 @@ const productos = [
     descripcion: "Lote de Argollas y Aros Oro Goldfield"
   },
   {
-    id: 171,
+    id: 141,
     nombre: "Lote de Argollas Oro Italiano Goldfield",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1548,7 +1277,7 @@ const productos = [
     descripcion: "Lote de Argollas Oro Italiano Goldfield"
   },
   {
-    id: 172,
+    id: 142,
     nombre: "Lote de Aritos Pegados — Desde $18.990",
     categoria: "aros",
     material: "plata-nacional",
@@ -1558,7 +1287,7 @@ const productos = [
     opciones: [{"etiqueta":"Fila 1","precio":18990},{"etiqueta":"Fila 2","precio":24990},{"etiqueta":"Fila 3","precio":19990},{"etiqueta":"Fila 4","precio":21990}]
   },
   {
-    id: 173,
+    id: 143,
     nombre: "Lote de Aritos Oro Goldfield 18K Pegados",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1567,7 +1296,7 @@ const productos = [
     descripcion: "Lote de Aritos Oro Goldfield 18K Pegados"
   },
   {
-    id: 174,
+    id: 144,
     nombre: "Lote de Aritos para Ellos Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1576,7 +1305,7 @@ const productos = [
     descripcion: "Lote de Aritos para Ellos Plata 925"
   },
   {
-    id: 175,
+    id: 145,
     nombre: "Lote de Aros Animados Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1585,7 +1314,7 @@ const productos = [
     descripcion: "Lote de Aros Animados Plata 925"
   },
   {
-    id: 176,
+    id: 146,
     nombre: "Lote Cajita Flash Aros Oro 18K",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1594,7 +1323,7 @@ const productos = [
     descripcion: "Lote Cajita Flash Aros Oro 18K"
   },
   {
-    id: 177,
+    id: 147,
     nombre: "Lote de Aritos Pegados Pelotitas",
     categoria: "aros",
     material: "plata-nacional",
@@ -1603,7 +1332,7 @@ const productos = [
     descripcion: "Lote de Aritos Pegados Pelotitas"
   },
   {
-    id: 178,
+    id: 148,
     nombre: "Lote de Aros Pegados Cuadrados",
     categoria: "aros",
     material: "plata-nacional",
@@ -1612,16 +1341,7 @@ const productos = [
     descripcion: "Lote de Aros Pegados Cuadrados"
   },
   {
-    id: 179,
-    nombre: "Lote de Aritos Colores Plata 925",
-    categoria: "aros",
-    material: "plata-nacional",
-    precio: 10000,
-    imagen: "img/9f7f32e6-7197-4c42-a9ea-66efc03103e2.jpg",
-    descripcion: "Lote de Aritos Colores Plata 925"
-  },
-  {
-    id: 180,
+    id: 149,
     nombre: "Lote de Aritos Piedras Colores Plata 925",
     categoria: "aros",
     material: "plata-nacional",
@@ -1630,7 +1350,7 @@ const productos = [
     descripcion: "Lote de Aritos Piedras Colores Plata 925"
   },
   {
-    id: 181,
+    id: 150,
     nombre: "Lote Cajita Flash Oro GF",
     categoria: "aros",
     material: "oro-goldfit",
@@ -1639,7 +1359,7 @@ const productos = [
     descripcion: "Lote Cajita Flash Oro GF"
   },
   {
-    id: 182,
+    id: 151,
     nombre: "Aros Cruz",
     categoria: "aros",
     material: "plata-nacional",
@@ -1648,7 +1368,7 @@ const productos = [
     descripcion: "Aros Cruz"
   },
   {
-    id: 183,
+    id: 152,
     nombre: "Oferta Medallones Equipos",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1657,7 +1377,7 @@ const productos = [
     descripcion: "Oferta Medallones Equipos"
   },
   {
-    id: 184,
+    id: 153,
     nombre: "Lote de Colgantes Religiosos",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1666,7 +1386,7 @@ const productos = [
     descripcion: "Lote de Colgantes Religiosos"
   },
   {
-    id: 185,
+    id: 154,
     nombre: "Lote de Cruces",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1675,7 +1395,7 @@ const productos = [
     descripcion: "Lote de Cruces"
   },
   {
-    id: 186,
+    id: 155,
     nombre: "Lote de Colgantes Pink Plata 925",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1684,7 +1404,7 @@ const productos = [
     descripcion: "Lote de Colgantes Pink Plata 925"
   },
   {
-    id: 187,
+    id: 156,
     nombre: "Lote Colgantes Nudo de Bruja",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1693,7 +1413,7 @@ const productos = [
     descripcion: "Lote Colgantes Nudo de Bruja"
   },
   {
-    id: 188,
+    id: 157,
     nombre: "Lote de Puntos de Luz Plata 925",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1702,7 +1422,7 @@ const productos = [
     descripcion: "Lote de Puntos de Luz Plata 925"
   },
   {
-    id: 189,
+    id: 158,
     nombre: "Lote de Colgantes Equipos",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1711,7 +1431,7 @@ const productos = [
     descripcion: "Lote de Colgantes Equipos"
   },
   {
-    id: 190,
+    id: 159,
     nombre: "Lote de Colgantes Puntos de Luz",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1720,7 +1440,7 @@ const productos = [
     descripcion: "Lote de Colgantes Puntos de Luz"
   },
   {
-    id: 191,
+    id: 160,
     nombre: "Lote Doglover",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1729,7 +1449,7 @@ const productos = [
     descripcion: "Lote Doglover"
   },
   {
-    id: 192,
+    id: 161,
     nombre: "Lote Perritos",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1738,7 +1458,7 @@ const productos = [
     descripcion: "Lote Perritos"
   },
   {
-    id: 193,
+    id: 162,
     nombre: "Colgantes Barbie",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1747,7 +1467,7 @@ const productos = [
     descripcion: "Colgantes Barbie"
   },
   {
-    id: 194,
+    id: 163,
     nombre: "3 Colgantes U de Chile",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1756,7 +1476,7 @@ const productos = [
     descripcion: "3 Colgantes U de Chile"
   },
   {
-    id: 195,
+    id: 164,
     nombre: "Lote 9 Colgantes Plata 925",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1765,7 +1485,7 @@ const productos = [
     descripcion: "Lote 9 Colgantes Plata 925"
   },
   {
-    id: 196,
+    id: 165,
     nombre: "Remate de Colgantes (13 unidades)",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1774,7 +1494,7 @@ const productos = [
     descripcion: "Remate de Colgantes (13 unidades)"
   },
   {
-    id: 197,
+    id: 166,
     nombre: "Remate de Colgantes (17 unidades) — $10.000",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1783,7 +1503,7 @@ const productos = [
     descripcion: "Remate de Colgantes (17 unidades) — $10.000"
   },
   {
-    id: 198,
+    id: 167,
     nombre: "Remate de Colgantes (14 unidades)",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1792,7 +1512,7 @@ const productos = [
     descripcion: "Remate de Colgantes (14 unidades)"
   },
   {
-    id: 199,
+    id: 168,
     nombre: "Lote de Colgantes Mariposas",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1801,7 +1521,7 @@ const productos = [
     descripcion: "Lote de Colgantes Mariposas"
   },
   {
-    id: 200,
+    id: 169,
     nombre: "20 Colgantes Van Cleef",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1810,16 +1530,7 @@ const productos = [
     descripcion: "20 Colgantes Van Cleef"
   },
   {
-    id: 201,
-    nombre: "3 Colgantes Colo Colo",
-    categoria: "colgantes",
-    material: "plata-nacional",
-    precio: 8900,
-    imagen: "img/A77C0FF8-5C2E-4502-ACFE-43F29679AFB4_2A234DCB-F8D5-405C-9570-1943BEE0577A.jpg",
-    descripcion: "3 Colgantes Colo Colo"
-  },
-  {
-    id: 202,
+    id: 170,
     nombre: "Remate de Colgantes (17 unidades) — $7.900",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1828,7 +1539,7 @@ const productos = [
     descripcion: "Remate de Colgantes (17 unidades) — $7.900"
   },
   {
-    id: 203,
+    id: 171,
     nombre: "Lote Económico de Colgantes (3 Niños y 3 Niñas)",
     categoria: "colgantes",
     material: "plata-nacional",
@@ -1837,7 +1548,7 @@ const productos = [
     descripcion: "Lote Económico de Colgantes (3 Niños y 3 Niñas)"
   },
   {
-    id: 204,
+    id: 172,
     nombre: "Medio Kilo Mixto (145 productos)",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1846,16 +1557,7 @@ const productos = [
     descripcion: "Medio Kilo Mixto (145 productos)"
   },
   {
-    id: 205,
-    nombre: "Lote de Conjuntos Cadenas Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 99990,
-    imagen: "img/a9e67a31-729e-4964-8c0b-03e2dae6301f.jpg",
-    descripcion: "Lote de Conjuntos Cadenas Plata 925"
-  },
-  {
-    id: 206,
+    id: 173,
     nombre: "Maleta Super Emprende",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1864,7 +1566,7 @@ const productos = [
     descripcion: "Maleta Super Emprende"
   },
   {
-    id: 207,
+    id: 174,
     nombre: "Maleta Emprendedora Full Pink 30 Productos",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1873,52 +1575,7 @@ const productos = [
     descripcion: "Maleta Emprendedora Full Pink 30 Productos"
   },
   {
-    id: 208,
-    nombre: "Lote de Conjuntos Cruces Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 64990,
-    imagen: "img/ce80dcde-ca57-4d25-a934-e3064762220f.jpg",
-    descripcion: "Lote de Conjuntos Cruces Plata 925"
-  },
-  {
-    id: 209,
-    nombre: "Maleta Emprendedora Full Pink",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 52990,
-    imagen: "img/53f882a7-c19b-40ff-ad87-3abe456487c7.jpg",
-    descripcion: "Maleta Emprendedora Full Pink"
-  },
-  {
-    id: 210,
-    nombre: "Conjunto de Collares Caballero Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 52900,
-    imagen: "img/18078919-8ED0-46CB-B6CA-A5583B148FD5_C00090B0-D625-4C74-9116-88DF36309293.jpg",
-    descripcion: "Conjunto de Collares Caballero Plata 925"
-  },
-  {
-    id: 211,
-    nombre: "Conjunto de Collares Cruz Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 42990,
-    imagen: "img/07DB44DE-8978-419A-A832-E0027DC2CAA4_480D0151-6347-45AA-891F-E1A951F8A260.jpg",
-    descripcion: "Conjunto de Collares Cruz Plata 925"
-  },
-  {
-    id: 212,
-    nombre: "Conjunto de Collares Jesús Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 36900,
-    imagen: "img/33C3D202-A8DE-43C0-9D6E-8EECA37892DD_B2C7EAF0-4316-4CD4-9AF1-ECC1E1868D2D.jpg",
-    descripcion: "Conjunto de Collares Jesús Plata 925"
-  },
-  {
-    id: 213,
+    id: 175,
     nombre: "Lote Conjuntos Nudo de Bruja",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1927,16 +1584,7 @@ const productos = [
     descripcion: "Lote Conjuntos Nudo de Bruja"
   },
   {
-    id: 214,
-    nombre: "Lote Principal Love",
-    categoria: "conjuntos",
-    material: "oro-goldfit",
-    precio: 27500,
-    imagen: "img/86a5e214-8192-48d0-a90c-70f706eacec2.jpg",
-    descripcion: "Lote Principal Love"
-  },
-  {
-    id: 215,
+    id: 176,
     nombre: "Lote de Conjuntos Red",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1945,7 +1593,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Red"
   },
   {
-    id: 216,
+    id: 177,
     nombre: "Lote de Conjuntos Luxury Pink Plata 925",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1954,7 +1602,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Luxury Pink Plata 925"
   },
   {
-    id: 217,
+    id: 178,
     nombre: "Lote de Conjuntos",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1963,7 +1611,7 @@ const productos = [
     descripcion: "Lote de Conjuntos"
   },
   {
-    id: 218,
+    id: 179,
     nombre: "Lote de Conjuntos Pink — $23.990",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1972,7 +1620,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Pink — $23.990"
   },
   {
-    id: 219,
+    id: 180,
     nombre: "Lote de Conjuntos Dije Plata 925",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1981,7 +1629,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Dije Plata 925"
   },
   {
-    id: 220,
+    id: 181,
     nombre: "Lote de Conjuntos Colgantes Plata 925",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1990,7 +1638,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Colgantes Plata 925"
   },
   {
-    id: 221,
+    id: 182,
     nombre: "Lote de Conjuntos Figuras Plata 925",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -1999,16 +1647,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Figuras Plata 925"
   },
   {
-    id: 222,
-    nombre: "Lote de Conjuntos Dijes Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 22990,
-    imagen: "img/5bbc7c76-3889-422c-a3ec-3dd13ee754b9.jpg",
-    descripcion: "Lote de Conjuntos Dijes Plata 925"
-  },
-  {
-    id: 223,
+    id: 183,
     nombre: "Lote Conjuntos Colgantes",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2017,7 +1656,7 @@ const productos = [
     descripcion: "Lote Conjuntos Colgantes"
   },
   {
-    id: 224,
+    id: 184,
     nombre: "Lote de Conjuntos Nudo de Bruja",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2026,16 +1665,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Nudo de Bruja"
   },
   {
-    id: 225,
-    nombre: "Lote de Conjuntos Trébol Plata 925",
-    categoria: "conjuntos",
-    material: "plata-nacional",
-    precio: 20990,
-    imagen: "img/a2dd22a0-75cf-45fe-9a46-f55514160e56.jpg",
-    descripcion: "Lote de Conjuntos Trébol Plata 925"
-  },
-  {
-    id: 226,
+    id: 185,
     nombre: "Lote de Conjuntos Plata 925",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2044,7 +1674,7 @@ const productos = [
     descripcion: "Lote de Conjuntos Plata 925"
   },
   {
-    id: 227,
+    id: 186,
     nombre: "Conjunto Pink Luxury",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2053,7 +1683,7 @@ const productos = [
     descripcion: "Conjunto Pink Luxury"
   },
   {
-    id: 228,
+    id: 187,
     nombre: "Lote Conjuntos Día de la Madre (6 Collares + 6 Colgantes)",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2062,7 +1692,7 @@ const productos = [
     descripcion: "Lote Conjuntos Día de la Madre (6 Collares + 6 Colgantes)"
   },
   {
-    id: 229,
+    id: 188,
     nombre: "Lote Inicia Tu Negocio",
     categoria: "conjuntos",
     material: "plata-nacional",
@@ -2071,7 +1701,7 @@ const productos = [
     descripcion: "Lote Inicia Tu Negocio"
   },
   {
-    id: 230,
+    id: 189,
     nombre: "Oferta Anillos",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2081,7 +1711,7 @@ const productos = [
     opciones: [{"etiqueta":"30 anillos","precio":69990},{"etiqueta":"60 anillos","precio":119990}]
   },
   {
-    id: 231,
+    id: 190,
     nombre: "Lote de Anillos Variado",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2090,7 +1720,7 @@ const productos = [
     descripcion: "Lote de Anillos Variado"
   },
   {
-    id: 232,
+    id: 191,
     nombre: "Lote de Anillos Variados Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2099,7 +1729,7 @@ const productos = [
     descripcion: "Lote de Anillos Variados Plata 925"
   },
   {
-    id: 233,
+    id: 192,
     nombre: "Lote de Anillos Bandeja Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2108,7 +1738,7 @@ const productos = [
     descripcion: "Lote de Anillos Bandeja Plata 925"
   },
   {
-    id: 234,
+    id: 193,
     nombre: "Lote de Anillos Bandeja Colores Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2117,7 +1747,7 @@ const productos = [
     descripcion: "Lote de Anillos Bandeja Colores Plata 925"
   },
   {
-    id: 235,
+    id: 194,
     nombre: "Lote de Anillos Luxury Love",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2126,7 +1756,7 @@ const productos = [
     descripcion: "Lote de Anillos Luxury Love"
   },
   {
-    id: 236,
+    id: 195,
     nombre: "Lote de Anillos Esmeralda",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2135,7 +1765,7 @@ const productos = [
     descripcion: "Lote de Anillos Esmeralda"
   },
   {
-    id: 237,
+    id: 196,
     nombre: "Lote de Anillos Variados Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2144,7 +1774,7 @@ const productos = [
     descripcion: "Lote de Anillos Variados Plata 925"
   },
   {
-    id: 238,
+    id: 197,
     nombre: "Lote de Anillos Love Luxury Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2153,7 +1783,7 @@ const productos = [
     descripcion: "Lote de Anillos Love Luxury Plata 925"
   },
   {
-    id: 239,
+    id: 198,
     nombre: "Super Lote de Anillos Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2162,7 +1792,7 @@ const productos = [
     descripcion: "Super Lote de Anillos Plata 925"
   },
   {
-    id: 240,
+    id: 199,
     nombre: "Lote de Anillos Mixto",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2171,7 +1801,16 @@ const productos = [
     descripcion: "Lote de Anillos Mixto"
   },
   {
-    id: 241,
+    id: 200,
+    nombre: "Lote Anillos Luxury Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 32999,
+    imagen: "img/3d5eda02-5046-4ee7-b539-e6ffb5a89c57.jpg",
+    descripcion: "Lote Anillos Luxury Plata 925"
+  },
+  {
+    id: 201,
     nombre: "Lote de Anillos Lux Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2180,7 +1819,7 @@ const productos = [
     descripcion: "Lote de Anillos Lux Plata 925"
   },
   {
-    id: 242,
+    id: 202,
     nombre: "Lote de Anillos Luxury Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2189,7 +1828,16 @@ const productos = [
     descripcion: "Lote de Anillos Luxury Plata 925"
   },
   {
-    id: 243,
+    id: 203,
+    nombre: "Lote Anillos Colorido Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 32990,
+    imagen: "img/867aab0f-b83d-45d9-9764-bd46b29bcd4b.jpg",
+    descripcion: "Lote Anillos Colorido Plata 925"
+  },
+  {
+    id: 204,
     nombre: "Lote 10 Anillos Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2198,7 +1846,7 @@ const productos = [
     descripcion: "Lote 10 Anillos Plata 925"
   },
   {
-    id: 244,
+    id: 205,
     nombre: "Lote de Anillos Oro Goldfield 18K Variado",
     categoria: "anillos",
     material: "oro-goldfit",
@@ -2207,7 +1855,7 @@ const productos = [
     descripcion: "Lote de Anillos Oro Goldfield 18K Variado"
   },
   {
-    id: 245,
+    id: 206,
     nombre: "Lote Anillos Pandora Corazón Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2216,16 +1864,16 @@ const productos = [
     descripcion: "Lote Anillos Pandora Corazón Plata 925"
   },
   {
-    id: 246,
-    nombre: "Lote de Anillos Love Pink Plata 925",
+    id: 207,
+    nombre: "Lote Anillos Love Lux Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
-    precio: 21999,
-    imagen: "img/186d1ccc-2891-45d4-adab-eeb7db60d16e.jpg",
-    descripcion: "Lote de Anillos Love Pink Plata 925"
+    precio: 22990,
+    imagen: "img/e372ae35-629b-4b90-826c-473eb8659c06.jpg",
+    descripcion: "Lote Anillos Love Lux Plata 925"
   },
   {
-    id: 247,
+    id: 208,
     nombre: "Lote de Anillos Lady",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2234,7 +1882,7 @@ const productos = [
     descripcion: "Lote de Anillos Lady"
   },
   {
-    id: 248,
+    id: 209,
     nombre: "Lote de Anillos Azul",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2243,7 +1891,7 @@ const productos = [
     descripcion: "Lote de Anillos Azul"
   },
   {
-    id: 249,
+    id: 210,
     nombre: "Lote de Anillos Oro Goldfield 18K",
     categoria: "anillos",
     material: "oro-goldfit",
@@ -2253,7 +1901,7 @@ const productos = [
     opciones: [{"etiqueta":"Columna 1","precio":20990},{"etiqueta":"Columna 2","precio":23990},{"etiqueta":"Columna 3","precio":23990},{"etiqueta":"Columna 4","precio":30990},{"etiqueta":"Columna 5","precio":28990}]
   },
   {
-    id: 250,
+    id: 211,
     nombre: "Lote de Anillos Solitario",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2262,7 +1910,7 @@ const productos = [
     descripcion: "Lote de Anillos Solitario"
   },
   {
-    id: 251,
+    id: 212,
     nombre: "Lote de Anillos Pink Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2271,7 +1919,7 @@ const productos = [
     descripcion: "Lote de Anillos Pink Plata 925"
   },
   {
-    id: 252,
+    id: 213,
     nombre: "Lote de Anillos Love Red Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2280,16 +1928,7 @@ const productos = [
     descripcion: "Lote de Anillos Love Red Plata 925"
   },
   {
-    id: 253,
-    nombre: "Lote de Anillos Clásicos Plata 925",
-    categoria: "anillos",
-    material: "plata-nacional",
-    precio: 20990,
-    imagen: "img/f56e3b06-480b-4b26-870f-90423ade5550.jpg",
-    descripcion: "Lote de Anillos Clásicos Plata 925"
-  },
-  {
-    id: 254,
+    id: 214,
     nombre: "Lote de Anillos Corazón Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2298,7 +1937,7 @@ const productos = [
     descripcion: "Lote de Anillos Corazón Plata 925"
   },
   {
-    id: 255,
+    id: 215,
     nombre: "Lote de Anillos Corazón Colores Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2307,7 +1946,7 @@ const productos = [
     descripcion: "Lote de Anillos Corazón Colores Plata 925"
   },
   {
-    id: 256,
+    id: 216,
     nombre: "Lote de Anillos Disponibles Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2316,7 +1955,7 @@ const productos = [
     descripcion: "Lote de Anillos Disponibles Plata 925"
   },
   {
-    id: 257,
+    id: 217,
     nombre: "Lote de Anillos Disponibles Rojo Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2325,7 +1964,7 @@ const productos = [
     descripcion: "Lote de Anillos Disponibles Rojo Plata 925"
   },
   {
-    id: 258,
+    id: 218,
     nombre: "Lote de Anillos Variados Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2334,7 +1973,7 @@ const productos = [
     descripcion: "Lote de Anillos Variados Plata 925"
   },
   {
-    id: 259,
+    id: 219,
     nombre: "Lote de Anillos Colores Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2343,7 +1982,7 @@ const productos = [
     descripcion: "Lote de Anillos Colores Plata 925"
   },
   {
-    id: 260,
+    id: 220,
     nombre: "Lote de Anillos Love Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2352,7 +1991,52 @@ const productos = [
     descripcion: "Lote de Anillos Love Plata 925"
   },
   {
-    id: 261,
+    id: 221,
+    nombre: "Lote Anillos Flores Colores Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 20900,
+    imagen: "img/31a9f412-e5d6-417f-8392-954fb42405d4.jpg",
+    descripcion: "Lote Anillos Flores Colores Plata 925"
+  },
+  {
+    id: 222,
+    nombre: "Lote Anillos Luxury Amarillo Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 20900,
+    imagen: "img/33fca9ad-bb22-4cee-9337-7d04231eea83.jpg",
+    descripcion: "Lote Anillos Luxury Amarillo Plata 925"
+  },
+  {
+    id: 223,
+    nombre: "Lote Anillos Blue Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 19990,
+    imagen: "img/1e8bba94-e093-4804-bb63-3ce96c2b5506.jpg",
+    descripcion: "Lote Anillos Blue Plata 925"
+  },
+  {
+    id: 224,
+    nombre: "Lote Anillos Verde Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 19990,
+    imagen: "img/341070c9-0b96-4fe3-b6fb-1c7f5d313b2c.jpg",
+    descripcion: "Lote Anillos Verde Plata 925"
+  },
+  {
+    id: 225,
+    nombre: "Lote Anillos Rojo Plata 925",
+    categoria: "anillos",
+    material: "plata-nacional",
+    precio: 19990,
+    imagen: "img/ef755233-f2cf-4c5e-850b-4ecadbe101e8.jpg",
+    descripcion: "Lote Anillos Rojo Plata 925"
+  },
+  {
+    id: 226,
     nombre: "Anillos de Hombre Plata 925",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2362,7 +2046,7 @@ const productos = [
     opciones: [{"etiqueta":"1 unidad","precio":18900},{"etiqueta":"3 unidades","precio":50000},{"etiqueta":"5 unidades","precio":75000},{"etiqueta":"10 unidades","precio":125000}]
   },
   {
-    id: 262,
+    id: 227,
     nombre: "Anillos Ajustables Equipos (2 unidades)",
     categoria: "anillos",
     material: "plata-nacional",
@@ -2371,7 +2055,16 @@ const productos = [
     descripcion: "Anillos Ajustables Equipos (2 unidades)"
   },
   {
-    id: 263,
+    id: 228,
+    nombre: "Medio Kilo Surtido de Joyas (129 Productos)",
+    categoria: "exhibidores",
+    material: "plata-nacional",
+    precio: 340000,
+    imagen: "img/60fe5392-196a-4a89-87bc-a05c7c75b78c.jpg",
+    descripcion: "Medio Kilo Surtido de Joyas (129 Productos)"
+  },
+  {
+    id: 229,
     nombre: "Maleta de Cuero Joyero",
     categoria: "exhibidores",
     material: "plata-nacional",
@@ -2380,7 +2073,7 @@ const productos = [
     descripcion: "Maleta de Cuero Joyero"
   },
   {
-    id: 264,
+    id: 230,
     nombre: "Maleta de Cuero Pink Joyero",
     categoria: "exhibidores",
     material: "plata-nacional",
@@ -2389,7 +2082,7 @@ const productos = [
     descripcion: "Maleta de Cuero Pink Joyero"
   },
   {
-    id: 265,
+    id: 231,
     nombre: "Exhibidor Maleta Mediana",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2398,7 +2091,7 @@ const productos = [
     descripcion: "Exhibidor Maleta Mediana"
   },
   {
-    id: 266,
+    id: 232,
     nombre: "Gramera 300 Gramos",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2407,7 +2100,7 @@ const productos = [
     descripcion: "Gramera 300 Gramos"
   },
   {
-    id: 267,
+    id: 233,
     nombre: "Cuello Exhibidor de Cuero 18cm",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2416,7 +2109,7 @@ const productos = [
     descripcion: "Cuello Exhibidor de Cuero 18cm"
   },
   {
-    id: 268,
+    id: 234,
     nombre: "Líquido Limpiador de Joyas Silver Shine",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2425,7 +2118,7 @@ const productos = [
     descripcion: "Líquido Limpiador de Joyas Silver Shine"
   },
   {
-    id: 269,
+    id: 235,
     nombre: "Maleta Joyero Negra y Rosada",
     categoria: "exhibidores",
     material: "plata-nacional",
@@ -2434,16 +2127,7 @@ const productos = [
     descripcion: "Maleta Joyero Negra y Rosada"
   },
   {
-    id: 270,
-    nombre: "Pack Básico Emprendedor",
-    categoria: "exhibidores",
-    material: "plata-nacional",
-    precio: 6500,
-    imagen: "img/7E743069-0FEA-4A91-9A89-9B3F9C03707B_A6440329-8444-42E0-BB53-01FDDFE838BD.jpg",
-    descripcion: "Pack Básico Emprendedor"
-  },
-  {
-    id: 271,
+    id: 236,
     nombre: "Cuello Exhibidor de Terciopelo 25cm",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2452,7 +2136,7 @@ const productos = [
     descripcion: "Cuello Exhibidor de Terciopelo 25cm"
   },
   {
-    id: 272,
+    id: 237,
     nombre: "Exhibidor de Pulseras",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2461,7 +2145,7 @@ const productos = [
     descripcion: "Exhibidor de Pulseras"
   },
   {
-    id: 273,
+    id: 238,
     nombre: "Exhibidor de Anillos y Aros 21x13cm",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2470,7 +2154,7 @@ const productos = [
     descripcion: "Exhibidor de Anillos y Aros 21x13cm"
   },
   {
-    id: 274,
+    id: 239,
     nombre: "Medidor de Anillos",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2479,7 +2163,7 @@ const productos = [
     descripcion: "Medidor de Anillos"
   },
   {
-    id: 275,
+    id: 240,
     nombre: "Paños de Pulir Alta Calidad (12 unidades)",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2488,7 +2172,7 @@ const productos = [
     descripcion: "Paños de Pulir Alta Calidad (12 unidades)"
   },
   {
-    id: 276,
+    id: 241,
     nombre: "Exhibidores de Anillos y Aros",
     categoria: "exhibidores",
     material: "plata-nacional",
@@ -2497,7 +2181,7 @@ const productos = [
     descripcion: "Exhibidores de Anillos y Aros"
   },
   {
-    id: 277,
+    id: 242,
     nombre: "Exhibidor de Aros y Conjuntos",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2506,7 +2190,7 @@ const productos = [
     descripcion: "Exhibidor de Aros y Conjuntos"
   },
   {
-    id: 278,
+    id: 243,
     nombre: "Medidor de Dedos",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2515,7 +2199,7 @@ const productos = [
     descripcion: "Medidor de Dedos"
   },
   {
-    id: 279,
+    id: 244,
     nombre: "Bolsas de Organza (50 unidades)",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2524,7 +2208,7 @@ const productos = [
     descripcion: "Bolsas de Organza (50 unidades)"
   },
   {
-    id: 280,
+    id: 245,
     nombre: "Exhibidor Mini Joyero",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2533,7 +2217,7 @@ const productos = [
     descripcion: "Exhibidor Mini Joyero"
   },
   {
-    id: 281,
+    id: 246,
     nombre: "Etiquetas de Precio (100 unidades)",
     categoria: "exhibidores",
     material: "accesorio",
@@ -2542,7 +2226,7 @@ const productos = [
     descripcion: "Etiquetas de Precio (100 unidades)"
   },
   {
-    id: 282,
+    id: 247,
     nombre: "Mini Joyeros de Colores",
     categoria: "exhibidores",
     material: "plata-nacional",
@@ -2552,7 +2236,7 @@ const productos = [
     opciones: [{"etiqueta":"1 unidad","precio":3000},{"etiqueta":"2 unidades","precio":5000}]
   },
   {
-    id: 283,
+    id: 248,
     nombre: "Exhibidor Aros Pegados",
     categoria: "exhibidores",
     material: "accesorio",
