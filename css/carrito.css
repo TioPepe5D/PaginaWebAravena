@@ -453,9 +453,10 @@ body > .footer { margin-top: auto; }
   border: 1px solid var(--color-plata-claro);
   border-radius: 24px 24px 0 0;
   padding: 32px 28px 40px;
+  padding-bottom: calc(40px + var(--bnav, 56px) + var(--bnav-gap, 14px) + env(safe-area-inset-bottom, 0px));
   width: 100%;
   max-width: 480px;
-  max-height: 90vh;
+  max-height: calc(90vh - var(--bnav, 56px) - var(--bnav-gap, 14px));
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   transform: translateY(100%);
