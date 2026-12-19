@@ -462,15 +462,12 @@ function abrirDetalleProducto(id) {
           </button>`).join('')}
         </div>
       </div>` : ''}
-      <div class="detalle-cantidad-wrap">
-        <span class="detalle-cantidad-label">Cantidad</span>
+      <div class="detalle-acciones">
         <div class="cantidad-selector">
           <button onclick="detalleCambiarCantidad(-1)">−</button>
           <span class="cantidad-valor" id="detalle-cantidad">1</span>
           <button onclick="detalleCambiarCantidad(1)">+</button>
         </div>
-      </div>
-      <div class="detalle-acciones">
         <button class="btn-detalle-agregar" id="btn-detalle-agregar" onclick="detalleAgregarAlCarrito(${producto.id})">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>

@@ -1562,15 +1562,26 @@ img { max-width: 100%; display: block; }
 .detalle-acciones {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
-.detalle-acciones .btn-detalle-agregar {
-  flex: 1;
+.detalle-acciones .cantidad-selector {
+  flex-shrink: 0;
+  align-self: auto;
+}
+.detalle-acciones .cantidad-selector button {
+  width: 36px;
+  height: 44px;
+  font-size: 1.2rem;
+}
+.detalle-acciones .cantidad-valor {
+  min-width: 28px;
+  padding: 6px 4px;
+  font-size: 0.95rem;
 }
 .btn-detalle-favorito {
   flex-shrink: 0;
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--color-plata-claro);
   background: var(--color-fondo-secundario);
@@ -1874,29 +1885,25 @@ img { max-width: 100%; display: block; }
 }
 .btn-opciones-card { background: linear-gradient(135deg, var(--color-diamante), var(--color-primario)); }
 
-.detalle-cantidad-wrap {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.detalle-cantidad-label { font-size: 0.85rem; font-weight: 600; color: var(--color-texto-suave); }
+.detalle-cantidad-wrap { display: none; }
 
 .btn-detalle-agregar {
-  width: 100%;
-  padding: 16px;
+  flex: 1;
+  padding: 14px 16px;
   background: linear-gradient(135deg, var(--color-primario), var(--color-primario-oscuro));
   color: #fff;
   border: none;
   border-radius: 999px;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 600;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   transition: all 0.25s ease;
-  box-shadow: 0 0 20px rgba(30,157,241,0.3);
+  box-shadow: 0 0 20px rgba(30,157,241,0.25);
+  min-width: 0;
 }
 .btn-detalle-agregar:hover {
   box-shadow: var(--led-glow);
@@ -1907,22 +1914,26 @@ img { max-width: 100%; display: block; }
    badges sueltos que repetían lo mismo sin decir nada concreto */
 .detalle-beneficios {
   border-top: 1px solid var(--color-borde);
-  padding-top: 14px;
-  margin-top: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+  padding-top: 12px;
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 6px;
 }
 .detalle-beneficio {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 7px;
+  background: var(--color-fondo-secundario);
+  border-radius: 10px;
+  padding: 8px 10px;
 }
-.detalle-beneficio-icono { font-size: 0.95rem; flex: 0 0 auto; }
+.detalle-beneficio-icono { font-size: 1rem; flex: 0 0 auto; }
 .detalle-beneficio-txt {
-  font-size: 0.8rem;
-  line-height: 1.35;
+  font-size: 0.75rem;
+  line-height: 1.3;
   color: var(--color-texto-suave);
+  font-weight: 500;
 }
 
 /* =============================================
