@@ -976,6 +976,12 @@ img { max-width: 100%; display: block; }
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;     /* no arrastra la página al llegar al borde */
   cursor: grab;
+  /* Fuerza capa GPU propia para evitar pantalla negra en iOS Safari */
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  isolation: isolate;
 }
 .marquee::-webkit-scrollbar { display: none; }
 .marquee.arrastrando { cursor: grabbing; }
@@ -987,7 +993,10 @@ img { max-width: 100%; display: block; }
 .marquee-track {
   display: flex;
   width: max-content;
-  will-change: transform;
+  /* will-change en scroll-position es más seguro que transform en iOS */
+  will-change: scroll-position;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
 }
 .marquee-track .producto-card {
   width: 250px;
