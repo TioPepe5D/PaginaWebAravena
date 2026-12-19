@@ -818,10 +818,15 @@ function abrirModalTransferencia() {
   if (btnDatos) btnDatos.disabled = !hayDatos;
 
   overlay.classList.add("activo");
+  document.body.style.overflow = "hidden";
+  // Resetea el scroll al inicio cada vez que se abre (iOS recuerda el anterior)
+  const modal = overlay.querySelector(".modal-transferencia");
+  if (modal) modal.scrollTop = 0;
 }
 
 function cerrarModalTransferencia() {
   document.getElementById("modal-transf-overlay")?.classList.remove("activo");
+  document.body.style.overflow = "";
 }
 
 /* ── Configurar botones ── */

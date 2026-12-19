@@ -459,6 +459,8 @@ body > .footer { margin-top: auto; }
   max-height: calc(90vh - var(--bnav, 56px) - var(--bnav-gap, 14px));
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
   transform: translateY(100%);
   transition: transform 0.4s cubic-bezier(0.34,1.2,0.64,1);
 }
