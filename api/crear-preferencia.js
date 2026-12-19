@@ -42,7 +42,12 @@ module.exports = async (req, res) => {
   let porId = new Map();
   try {
     const productosEstaticos = require("../js/products.js");
-    porId = new Map(productosEstaticos.map(p => [String(p.id), p]));
+    if (Array.isArray(productosEstaticos) && productosEstaticos.length > 0) {
+      porId = new Map(productosEstaticos.map(p => [String(p.id), p]));
+      console.log(`[crear-preferencia] products.js OK: ${productosEstaticos.length} productos`);
+    } else {
+      console.error("[crear-preferencia] products.js no devolvió array:", typeof productosEstaticos, productosEstaticos);
+    }
   } catch (e) {
     console.error("[crear-preferencia] No se pudo leer products.js:", e.message);
   }
