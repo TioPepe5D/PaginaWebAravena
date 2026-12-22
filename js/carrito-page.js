@@ -145,7 +145,10 @@ function renderizarCarritoPage() {
 
   if (subtotalEl)  subtotalEl.textContent  = "$" + subtotal.toLocaleString("es-CL") + " CLP";
   if (comisionEl)  comisionEl.textContent  = "$" + comision.toLocaleString("es-CL") + " CLP";
-  if (comisionRow) comisionRow.style.display = subtotal > 0 ? "flex" : "none";
+  const comisionNota = document.getElementById("carrito-aside-comision-nota");
+  const mostrarComision = subtotal > 0 ? "flex" : "none";
+  if (comisionRow) comisionRow.style.display = mostrarComision;
+  if (comisionNota) comisionNota.style.display = subtotal > 0 ? "block" : "none";
   if (totalEl)     totalEl.textContent = "$" + total.toLocaleString("es-CL") + " CLP";
 
   renderizarSugeridos();
