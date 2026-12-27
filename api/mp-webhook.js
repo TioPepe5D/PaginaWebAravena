@@ -1,5 +1,6 @@
 const { MercadoPagoConfig, Payment } = require("mercadopago");
 const { createClient } = require("@supabase/supabase-js");
+const enviarCorreoConfirmacion = require("./_correo");
 
 /* La URL del proyecto Supabase es la misma en todo el backend y va fija,
    igual que en crear-preferencia y el resto de endpoints. Antes este webhook
@@ -77,11 +78,15 @@ module.exports = async (req, res) => {
     // Actualizar Supabase con la service role key (solo en servidor)
     const supabase = createClient(SUPA_URL, process.env.SUPABASE_SERVICE_KEY);
 
-    // Con .select() confirmamos que la fila realmente se actualizó
+    /* Nunca degradar un pedido que ya está en estado final.
+       Si MP repite el aviso o llega un evento tardío, el estado
+       "pagado" o "enviado" queda intacto y filas estará vacío. */
     const { data: filas, error } = await supabase
       .from("pedidos")
       .update({ estado, mp_payment_id: String(paymentId) })
       .eq("id", pedidoId)
+      .neq("estado", "pagado")
+      .neq("estado", "enviado")
       .select("id");
 
     if (error) {
@@ -94,30 +99,57 @@ module.exports = async (req, res) => {
     }
 
     if (!filas || filas.length === 0) {
-      // No hay ningún pedido con ese external_reference: reintentar no ayuda.
-      console.error(
-        "[Webhook MP] Ningún pedido con id/external_reference:",
-        pedidoId, "| pago:", paymentId, "| status:", mpStatus
+      /* Dos razones posibles: (1) el pedido no existe, (2) ya estaba en un
+         estado final y no se sobreescribió — ambas son OK, no reintentamos. */
+      console.log(
+        "[Webhook MP] Sin cambio — pedido", pedidoId,
+        "no encontrado o ya en estado final. mp_status:", mpStatus
       );
       return res.status(200).send("OK");
     }
 
     console.log("[Webhook MP] Pedido", pedidoId, "→", estado);
 
-    // Notificar por WhatsApp solo cuando el pago es aprobado
+    // Notificar por WhatsApp y enviar correo solo cuando el pago es aprobado
     if (estado === "pagado") {
       try {
         const { data: pedido } = await supabase
           .from("pedidos")
-          .select("total, items, user_id")
+          .select("total, items, user_id, datos_envio")
           .eq("id", pedidoId)
           .single();
 
-        const email = pago.payer?.email || "N/A";
+        const datosEnvio = pedido?.datos_envio || {};
+        const emailCliente =
+          datosEnvio.correo ||
+          pago.payer?.email ||
+          null;
         const total = pedido?.total ?? pago.transaction_amount ?? 0;
         const items = pedido?.items ?? [];
+        const subtotal = items.reduce((s, i) => s + (i.precio || 0) * (i.cantidad || 1), 0);
+        const comision = total - subtotal;
+        const nombre = datosEnvio.nombre || pago.payer?.first_name || "Cliente";
 
-        await enviarNotifWhatsApp({ pedidoId, total, items, email });
+        await enviarNotifWhatsApp({ pedidoId, total, items, email: emailCliente || "N/A" });
+
+        if (emailCliente) {
+          try {
+            await enviarCorreoConfirmacion({
+              nombre,
+              correo: emailCliente,
+              pedidoId,
+              items,
+              subtotal,
+              comision,
+              total,
+              datosEnvio,
+            });
+          } catch (ce) {
+            console.warn("[Webhook MP] Correo de confirmación falló (pago OK):", ce.message);
+          }
+        } else {
+          console.log("[Webhook MP] Sin correo del cliente — confirmación omitida.");
+        }
       } catch (ne) {
         console.warn("[Webhook MP] No se pudo notificar:", ne.message);
       }

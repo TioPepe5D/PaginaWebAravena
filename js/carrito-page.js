@@ -527,11 +527,11 @@ function confirmarEnvioYPagar() {
   if (!new RegExp(`^[0-9]{${pais.digitos}}$`).test(telNumero)) {
     return fail(`Teléfono inválido. Para ${pais.pais} son exactamente ${pais.digitos} dígitos (ej: ${pais.ejemplo}).`);
   }
-  /* El RUT (boleta o factura) es siempre opcional y NO bloquea la venta: si
-     viene vacío o con un error, se confirma con el cliente después. Se guarda
-     tal cual lo escribió. */
-  // El correo también es opcional: solo se valida el formato si escribieron algo.
-  if (correo && !_validarCorreo(correo)) {
+  /* El RUT es opcional y nunca bloquea la venta. */
+  if (!correo) {
+    return fail('El correo electrónico es obligatorio para enviarte la confirmación de tu compra.');
+  }
+  if (!_validarCorreo(correo)) {
     return fail('Correo electrónico inválido.');
   }
   if (preferencia === 'Domicilio' && (!domicilio || domicilio.length < 5)) {
