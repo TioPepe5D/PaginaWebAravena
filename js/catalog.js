@@ -17,9 +17,10 @@ let CATEGORIA_PAGINA = EN_PAGINA_CATEGORIA
 let ordenPrecio = "";
 
 // Paginación "Ver más" (grilla de búsqueda / página de categoría)
-const PRODUCTOS_POR_TANDA = 12;
+const PRODUCTOS_POR_TANDA = 24;
 let productosVisibles = PRODUCTOS_POR_TANDA;
 let esVerMas = false;
+let _scrollObserver = null;
 
 // Orden y etiquetas de las categorías del catálogo
 // "todos" es especial: su página muestra el catálogo completo
@@ -83,6 +84,7 @@ function barajar(arr) {
 
 function reiniciarPaginacion() {
   productosVisibles = PRODUCTOS_POR_TANDA;
+  if (_scrollObserver) { _scrollObserver.disconnect(); _scrollObserver = null; }
 }
 
 /* =============================================
@@ -284,10 +286,7 @@ function renderizarProductos() {
   }
 
   const total = filtrados.length;
-  // En la página de categorías se ven TODAS las fotos (sin "Ver más"),
-  // aunque no se haya elegido una categoría concreta. La paginación queda
-  // solo para los resultados de búsqueda de la portada.
-  const mostrados = EN_PAGINA_CATEGORIA ? total : Math.min(productosVisibles, total);
+  const mostrados = Math.min(productosVisibles, total);
   const inicioNuevo = esVerMas ? Math.max(0, mostrados - PRODUCTOS_POR_TANDA) : 0;
 
   grid.innerHTML = filtrados.slice(0, mostrados).map((p, i) => {
@@ -304,6 +303,7 @@ function renderizarProductos() {
   activarClickTarjetas(grid);
   setTimeout(() => grid.querySelectorAll(".animar").forEach(el => el.classList.add("visible")), 50);
   actualizarVerMas(mostrados, total);
+  _activarScrollInfinito(total);
 }
 
 function actualizarVerMas(mostrados, total) {
@@ -313,13 +313,9 @@ function actualizarVerMas(mostrados, total) {
     wrap.innerHTML = total > 0 ? `<p class="ver-mas-info">Mostrando las ${total} joyas</p>` : "";
     return;
   }
-  const siguiente = Math.min(PRODUCTOS_POR_TANDA, total - mostrados);
   wrap.innerHTML = `
     <p class="ver-mas-info">Mostrando ${mostrados} de ${total} joyas</p>
-    <button class="btn-ver-mas" onclick="verMas()">
-      Ver ${siguiente} más
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-    </button>`;
+    <div id="scroll-sentinel" style="height:1px"></div>`;
 }
 
 function verMas() {
@@ -327,6 +323,21 @@ function verMas() {
   productosVisibles += PRODUCTOS_POR_TANDA;
   renderizarProductos();
   esVerMas = false;
+}
+
+function _activarScrollInfinito(total) {
+  if (_scrollObserver) { _scrollObserver.disconnect(); _scrollObserver = null; }
+  if (productosVisibles >= total) return;
+  const sentinel = document.getElementById("scroll-sentinel");
+  if (!sentinel) return;
+  _scrollObserver = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      _scrollObserver.disconnect();
+      _scrollObserver = null;
+      verMas();
+    }
+  }, { rootMargin: "200px" });
+  _scrollObserver.observe(sentinel);
 }
 
 /* =============================================
